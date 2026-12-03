@@ -158,7 +158,7 @@ nsda-web-design-l3-guidebook/
 ├── unit7-css.html              # 🎯 Unit 7 — CSS & Frameworks (45 hrs)
 ├── unit8-design-to-web.html    # 🔨 Unit 8 — Design to Web (40 hrs)
 ├── unit9-javascript.html       # ⚡ Unit 9 — Core JavaScript (40 hrs)
-├── last-assessment.html        # 📝 Last Assessment — 70 Questions + Practical Jobs 1 & 2 (News Portal, Ecommerce, Word)
+├── practice-bank.html          # 📝 Practice Bank — 68 Unique Questions + 3 Capstone Lab Blueprints
 │
 ├── styles.css                  # 🎨 Design system — themes, components, layout
 ├── script.js                   # ⚙️ Shared logic — theme, search, scroll, UI

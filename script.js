@@ -412,7 +412,7 @@ document.addEventListener('DOMContentLoaded', () => {
       { title: 'Work with CSS & CSS Frameworks', url: 'unit7-css.html', code: 'OU-ICT-WD-04-L3-V2', keywords: 'css selectors box model grid flexbox responsive bootstrap tailwind foundation material ui z-index transforms keyframes mockup' },
       { title: 'Perform Design to Web', url: 'unit8-design-to-web.html', code: 'OU-ICT-WD-05-L3-V2', keywords: 'figma xd photoshop psd mockup design conversion slice layers smart object gimp illustrator webp' },
       { title: 'Work with Core JavaScript', url: 'unit9-javascript.html', code: 'OU-ICT-WD-06-L3-V2', keywords: 'javascript variables functions dom bom events loops arrays jquery try catch bigint symbol map set devtools debugging' },
-      { title: 'Last Assessment, Viva & Practical Jobs (1 & 2)', url: 'last-assessment.html', code: 'EXAM + JOBS', keywords: 'last assessment exam viva oral practical job 1 job 2 news portal ecommerce laragon cambria word project concept report mcq written bangla powerpoint f5 excel formula jquery bootstrap cms animation ellipsis visibility hidden port 80 radiation carpal tunnel wcag font-face badge pill' },
+      { title: 'Practice Bank & Hands-On Lab Projects', url: 'practice-bank.html', code: 'PRACTICE-LABS', keywords: 'practice question bank mock oral viva mcq written capstone lab news portal ecommerce laragon cambria word project concept report bangla powerpoint f5 excel formula jquery bootstrap cms animation ellipsis visibility hidden port 80 radiation carpal tunnel wcag font-face badge pill' },
     ];
 
     searchInput.addEventListener('input', (e) => {
