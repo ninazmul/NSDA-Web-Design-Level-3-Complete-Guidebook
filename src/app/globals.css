@@ -152,17 +152,18 @@ body { padding-top: var(--header-height); background: var(--bg-primary); }
 .course-table { background: var(--bg-secondary); border-color: var(--border-color); }
 .home-content > .section { background: var(--bg-primary)!important; }
 .home-content > .section:nth-of-type(even) { background: var(--section-bg)!important; }
-.page-layout { max-width: 1440px; margin-top: 0!important; }
+.page-layout { width: 100%; max-width: 1440px; margin: 0 auto!important; }
 .sidebar { top: var(--header-height); height: calc(100vh - var(--header-height)); background: var(--bg-secondary); }
-.content { max-width: 100%; }
-.page-content { min-width: 0; }
-.unit-header { border-radius: 10px; box-shadow: none; }
-.unit-header { background: var(--bg-secondary); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm); }
+.content { width: 100%; max-width: 960px; margin: 0 auto; padding: 0; }
+.page-content { flex: 1; width: auto; max-width: none; min-width: 0; margin: 0; padding: 40px clamp(24px,4vw,56px) 64px; }
+.unit-header { padding: 28px clamp(22px,3vw,36px); border-radius: 10px; background: var(--bg-secondary); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm); }
 .unit-header h1 { letter-spacing: -.04em; }
-.legacy-content.lesson-content { padding: 0 20px 48px; }
-.legacy-content.lesson-content .page-content { max-width: 1040px; }
-.legacy-content.lesson-content .content { padding-top: 34px; }
+.legacy-content.lesson-content { width: 100%; padding: 0; }
+.legacy-content.lesson-content .page-content { max-width: none; }
+.legacy-content.lesson-content .content { max-width: 960px; padding: 0; }
 .unit-nav a { border-color: var(--border-color); }
+.home-content #about > div[style*="max-width:800px"] { padding-inline: 0!important; }
+.home-content #course-structure .course-table,.home-content #units-overview .units-grid { padding-inline: 0; }
 .footer,.site-footer { background: var(--bg-secondary); }
 .site-footer { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 26px max(28px,calc((100vw - 1256px)/2)); border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 12px; }
 .site-footer div { display: grid; gap: 5px; }
@@ -176,10 +177,11 @@ body { padding-top: var(--header-height); background: var(--bg-primary); }
   .mobile-menu-control { display: inline-flex!important; }
   .mobile-menu { position: absolute; top: calc(var(--header-height) + 1px); right: 12px; left: 12px; display: grid!important; gap: 3px; padding: 12px; border: 1px solid var(--border-color); border-radius: 10px; background: var(--bg-secondary); box-shadow: var(--shadow-lg); }
   .hero { padding: 72px 22px 56px; }
-  .legacy-content.lesson-content { padding: 0 14px 36px; }
+  .legacy-content.lesson-content { padding: 0; }
   .legacy-content.lesson-content .page-layout { min-height: auto; }
-  .legacy-content.lesson-content .page-content { width: 100%; }
-  .legacy-content.lesson-content .content { padding: 22px 12px; }
+  .legacy-content.lesson-content .page-content { width: 100%; padding: 28px 20px 72px; }
+  .legacy-content.lesson-content .content { max-width: none; padding: 0; }
+  .unit-header { padding: 24px 22px; }
   .legacy-content.lesson-content .content table { display: block; width: 100%; min-width: 0; max-width: 100%; overflow-x: auto; }
   .legacy-content.lesson-content .table-wrapper { max-width: 100%; }
   .site-footer { align-items: flex-start; flex-direction: column; padding: 24px 20px; }
@@ -196,6 +198,10 @@ body { padding-top: var(--header-height); background: var(--bg-primary); }
   .hero h1 { font-size: clamp(2rem,10vw,3rem); }
   .hero-stats { grid-template-columns: repeat(2,1fr); }
   .hero-stat { padding: 15px 9px; }
+  .legacy-content.lesson-content .page-content { padding: 22px 16px 72px; }
+  .unit-header { padding: 20px 18px; }
+  .home-content #about > div[style*="max-width:800px"] { padding-inline: 0!important; }
+  .home-content #course-structure .course-table,.home-content #units-overview .units-grid { padding-inline: 0; }
 }
 
 @media (max-width: 360px) {
