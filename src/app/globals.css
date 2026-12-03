@@ -145,7 +145,7 @@ body { padding-top: var(--header-height); background: var(--bg-primary); }
 .section-label { color: var(--accent-primary); }
 .section-title { letter-spacing: -.04em; }
 @media (min-width: 1024px) {
-  .hero h1 { width: 100%; max-width: 1200px; margin-inline: auto; text-align: left; }
+  .hero h1 { width: 100%; max-width: 1200px; margin-inline: auto; text-align: center; }
 }
 .unit-card { border-color: var(--border-color); background: var(--bg-secondary); box-shadow: var(--shadow-sm); }
 .unit-card::before { background: var(--accent-cyan); }
