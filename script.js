@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- Theme Toggle ---
   const themeToggle = document.getElementById('theme-toggle');
-  const savedTheme = localStorage.getItem('guidebook-theme') || 'dark';
+  const savedTheme = localStorage.getItem('guidebook-theme') || 'light';
   document.documentElement.setAttribute('data-theme', savedTheme);
   updateThemeIcon(savedTheme);
 

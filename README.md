@@ -106,7 +106,7 @@ JavaScript   → Theme toggle, scroll spy, search, interactivity
 | **HTML5** | Semantic page structure, SEO-optimized markup |
 | **CSS3** | Design system with CSS variables, responsive layout, glassmorphism |
 | **Vanilla JS** | Theme persistence, scroll spy, search, accordion, copy-to-clipboard |
-| **Google Fonts** | Inter & JetBrains Mono for premium typography |
+| **Google Fonts** | Plus Jakarta Sans, Inter & JetBrains Mono for crisp typography |
 
 ---
 
@@ -172,17 +172,16 @@ nsda-web-design-l3-guidebook/
 
 The CSS design system includes:
 
-### Color Palette
+### Color Palette (Daylight Studio & Carbon Dark)
 
-| Token | Dark Mode | Light Mode | Usage |
-|-------|-----------|------------|-------|
-| `--bg-primary` | `#0a0e1a` | `#f8fafc` | Page background |
-| `--bg-secondary` | `#0f1729` | `#f1f5f9` | Section backgrounds |
-| `--bg-card` | `#151d30` | `#ffffff` | Cards & containers |
-| `--accent-primary` | `#38bdf8` | `#0284c7` | Primary accent (sky blue) |
-| `--accent-secondary` | `#a78bfa` | `#7c3aed` | Secondary accent (purple) |
-| `--accent-green` | `#34d399` | `#059669` | Success & tips |
-| `--text-primary` | `#e2e8f0` | `#1e293b` | Primary text |
+| Token | Light Mode (Default) | Dark Mode | Usage |
+|-------|----------------------|-----------|-------|
+| `--bg-primary` | `#f8fafc` | `#09090b` | Page background |
+| `--bg-secondary` | `#ffffff` | `#111114` | Section & elevated surfaces |
+| `--bg-card` | `#ffffff` | `#16161a` | Cards & containers |
+| `--accent-primary` | `#1d4ed8` | `#3b82f6` | Brand accent (Royal Cobalt) |
+| `--accent-green` | `#047857` | `#34d399` | Success & tips |
+| `--text-primary` | `#0f172a` | `#fafafa` | High-contrast primary text |
 
 ### Typography
 
