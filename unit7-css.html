@@ -27,23 +27,27 @@
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-title">On This Page</div>
     <nav class="sidebar-nav">
-      <a href="#overview">Overview</a>
+      <a href="#overview">Overview & CS Comparison</a>
       <a href="#element1">1. Interpret CSS</a>
       <a href="#types">Types of CSS</a>
       <a href="#selectors">CSS Selectors</a>
       <a href="#element2">2. Layout & Styling</a>
-      <a href="#box-model">Box Model</a>
-      <a href="#positioning">Positioning</a>
-      <a href="#transitions">Transitions & Animations</a>
+      <a href="#box-model">Box Model & Calculation</a>
+      <a href="#positioning">Positioning & z-index</a>
+      <a href="#transitions">Transitions, 3D & Animations</a>
       <a href="#element3">3. Responsive Design</a>
-      <a href="#media-queries">Media Queries</a>
+      <a href="#media-queries">Media Queries & Types</a>
       <a href="#element4">4. CSS Grid</a>
-      <a href="#element5">5. CSS Frameworks</a>
-      <a href="#bootstrap">Bootstrap</a>
-      <a href="#components">Framework Components</a>
-      <a href="#element6">6. Testing & Optimization</a>
+      <a href="#element5">5. Configure CSS Frameworks</a>
+      <a href="#element6">6. Design with Frameworks</a>
+      <a href="#bootstrap">Bootstrap & Grid</a>
+      <a href="#components">21 Framework Components</a>
+      <a href="#mockups">Mockup Testing & A/B</a>
+      <a href="#element7">7. Testing & Optimization</a>
+      <a href="#cblm-tasks">CBLM Task & Job Sheets</a>
       <a href="#evidence">Evidence Guide</a>
       <a href="#exam-prep">Exam Question Bank & MCQs</a>
+      <a href="#self-checks">CBLM Self-Checks & Keys</a>
     </nav>
   </aside>
 
@@ -52,18 +56,32 @@
 
       <div class="unit-header">
         <div class="unit-header-meta">
-          <span class="unit-badge badge-occupation">Occupation Unit</span>
-          <span class="unit-badge badge-hours">⏱ 45 Hours</span>
+          <span class="unit-badge badge-occupation">Occupation Unit 4</span>
+          <span class="unit-badge badge-hours">⏱ 45 Hours (Merged CS V2)</span>
         </div>
         <h1>Unit 7: Work with CSS and Use CSS Framework for Web Design</h1>
         <p class="unit-header-desc">
-          <strong>Unit Code:</strong> OU-ICT-WD-04-L3-V2<br>
-          This unit covers interpreting and applying CSS, using responsive design, CSS Grid, transitions, animations, and CSS frameworks like Bootstrap and Tailwind CSS.
+          <strong>Current Unit Code:</strong> <code>OU-ICT-WD-04-L3-V2</code> | <strong>Standard:</strong> NSDA Level 3 Web Design (45 Hours)<br>
+          In CS V2, CSS and Front-End Frameworks were unified into one 7-Element unit. This module integrates <strong>CS V2</strong> with both <strong>CBLM Module 3 (<code>CBLM-ICT-WD-03-L3-EN-V1</code> — Working with CSS)</strong> and <strong>CBLM Module 6 (<code>CBLM-ICT-WD-06-L3-EN-V1</code> — Working with Front-end Framework)</strong>.
         </p>
       </div>
 
-      <h2 id="overview"><span class="icon">📋</span> Overview</h2>
-      <p>CSS (Cascading Style Sheets) controls the visual presentation of web pages. From colors and fonts to complex layouts and animations, CSS transforms plain HTML into beautiful, responsive websites.</p>
+      <h2 id="overview"><span class="icon">📋</span> Overview & CS vs. CBLM Consolidation</h2>
+      <p>CSS (Cascading Style Sheets) controls the layout, typography, colors, motion, and responsive behavior of web pages, while Front-End Frameworks (Bootstrap, Tailwind CSS, Foundation, Material UI) accelerate responsive UI development with tested components and utility grids.</p>
+
+      <div class="info-box tip">
+        <div class="info-box-title">🔍 CS V2 (Merged 45 Hours) vs. CBLM Modules 3 (20h) & 6 (55h)</div>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Source Document</th><th>Code & Duration</th><th>Scope & Coverage in Unit 7</th></tr></thead>
+            <tbody>
+              <tr><td><strong>CBLM Module 3</strong></td><td><code>CBLM-ICT-WD-03-L3-EN-V1</code> (20 hrs)</td><td>CSS types/priority, simple & combinator selectors, Box Model size math, positioning, transitions/gradients, 2D/3D transforms & animations, media queries (<code>all/screen/print/speech</code>), CSS Grid (<code>fr</code>/<code>minmax</code>/<code>repeat</code>), Task Sheet 1.1, Job Sheets 2.1–4.1, Self-Checks 1–4.</td></tr>
+              <tr><td><strong>CBLM Module 6</strong></td><td><code>CBLM-ICT-WD-06-L3-EN-V1</code> (55 hrs)</td><td>Responsive web & framework advantages, Bootstrap vs Foundation/Meteor/Ionic/Materialize, 12-col Grid, CDN vs local install, Bootstrap 5 components/JS plugins, Mockup creation/A/B/usability testing, Job Sheets 2–3, Self-Checks 1–3.</td></tr>
+              <tr><td><strong>Current CS V2</strong></td><td><code>OU-ICT-WD-04-L3-V2</code> (45 hrs)</td><td>Consolidates both modules into <strong>Elements 1–7</strong> (including Tailwind CSS, Material UI, all 21 framework components, Lighthouse performance & cross-browser optimization).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
 
       <h2 id="element1"><span class="icon">🎨</span> Element 1: Interpret and Structure CSS</h2>
 
@@ -90,9 +108,9 @@
         <table>
           <thead><tr><th>Type</th><th>Where</th><th>Example</th><th>Best For</th></tr></thead>
           <tbody>
-            <tr><td><strong>Inline</strong></td><td>Inside HTML element</td><td><code>&lt;p style="color:red;"&gt;</code></td><td>Quick, one-off styling (avoid in production)</td></tr>
-            <tr><td><strong>Internal/Embedded</strong></td><td>In <code>&lt;style&gt;</code> tag in <code>&lt;head&gt;</code></td><td><code>&lt;style&gt; p { color: red; } &lt;/style&gt;</code></td><td>Single-page styles</td></tr>
-            <tr><td><strong>External</strong></td><td>Separate .css file</td><td><code>&lt;link rel="stylesheet" href="styles.css"&gt;</code></td><td>Best practice for all projects ⭐</td></tr>
+            <tr><td><strong>Inline</strong></td><td>Inside HTML element (Highest Priority)</td><td><code>&lt;p style="color:red;"&gt;</code></td><td>Quick one-off tests (overrides Internal &amp; External)</td></tr>
+            <tr><td><strong>Internal/Embedded</strong></td><td>In <code>&lt;style&gt;</code> tag in <code>&lt;head&gt;</code> (2nd Priority)</td><td><code>&lt;style&gt; p { color: red; } &lt;/style&gt;</code></td><td>Single-page specific styles</td></tr>
+            <tr><td><strong>External</strong></td><td>Separate <code>.css</code> file linked via <code>&lt;link&gt;</code></td><td><code>&lt;link rel="stylesheet" href="styles.css"&gt;</code></td><td>Best practice for multi-page reusability &amp; caching ⭐</td></tr>
           </tbody>
         </table>
       </div>
@@ -109,9 +127,11 @@
             <tr><td><strong>Pseudo-class</strong></td><td><code>:state</code></td><td><code>a:hover { color: red; }</code></td><td>Elements in a specific state</td></tr>
             <tr><td><strong>Group</strong></td><td><code>a, b</code></td><td><code>h1, h2 { font-weight: bold; }</code></td><td>Multiple selectors at once</td></tr>
             <tr><td><strong>Descendant</strong></td><td><code>a b</code></td><td><code>nav a { color: white; }</code></td><td>Elements nested inside another</td></tr>
+            <tr><td><strong>Element + Class</strong></td><td><code>tag.class</code></td><td><code>p.intro { font-size: 18px; }</code></td><td>Only <code>&lt;p&gt;</code> elements having class="intro"</td></tr>
           </tbody>
         </table>
       </div>
+      <p class="text-muted"><strong>5 CSS Selector Categories (CBLM §1.4):</strong> Simple selectors (name, <code>#id</code>, <code>.class</code>, <code>*</code>), Combinator selectors (descendant <code>div p</code>, child <code>&gt;</code>, adjacent <code>+</code>, sibling <code>~</code>), Pseudo-class (<code>:hover</code>, <code>:focus</code>), Pseudo-element (<code>::before</code>, <code>::after</code>), and Attribute selectors (<code>[type="text"]</code>).</p>
 
       <h2 id="element2"><span class="icon">📐</span> Element 2: Apply CSS for Layout and Styling</h2>
 
@@ -135,6 +155,13 @@
 }</code></pre>
       </div>
 
+      <div class="info-box tip">
+        <div class="info-box-title">🧮 Box Model Total Size Calculation (CBLM §2.4 Formula)</div>
+        <p>By default (<code>box-sizing: content-box</code>), CSS <code>width</code> and <code>height</code> apply <strong>only to the content box</strong>:</p>
+        <p><strong>Total Element Width</strong> = <code>width</code> + <code>left/right padding</code> + <code>left/right border</code> (+ <code>margins</code> for outer footprint).<br>
+        <em>Example:</em> If <code>width: 320px; padding: 10px; border: 5px solid gray; margin: 0;</code> → Total Box Width = <code>320 + (10×2) + (5×2) + 0 = <strong>350px</strong></code>. Use <code>box-sizing: border-box;</code> so padding and border stay inside the declared 320px!</p>
+      </div>
+
       <h2 id="positioning"><span class="icon">📍</span> CSS Positioning</h2>
       <div class="table-wrapper">
         <table>
@@ -148,6 +175,7 @@
           </tbody>
         </table>
       </div>
+      <p class="text-muted"><strong>Stacking Order (<code>z-index</code>):</strong> Controls vertical layering of positioned elements (positive or negative integers); higher <code>z-index</code> appears on top.</p>
 
       <h2 id="transitions"><span class="icon">✨</span> Transitions, Gradients & Animations</h2>
 
@@ -166,25 +194,31 @@
 
 <span class="comment">/* Gradient — smooth color blends */</span>
 <span class="selector">.hero</span> {
-  <span class="property">background</span>: <span class="value">linear-gradient(135deg, #38bdf8, #a78bfa)</span>;
+  <span class="property">background-image</span>: <span class="value">linear-gradient(135deg, #38bdf8, #a78bfa)</span>;
+}
+<span class="selector">.badge-glow</span> {
+  <span class="property">background-image</span>: <span class="value">radial-gradient(circle, #38bdf8, #0284c7, #0f172a)</span>;
 }
 
-<span class="comment">/* Animation — keyframe-based */</span>
+<span class="comment">/* Animation — keyframe-based (duration, timing-function, delay, iteration-count, direction) */</span>
 <span class="keyword">@keyframes</span> <span class="func">fadeIn</span> {
   <span class="selector">from</span> { <span class="property">opacity</span>: <span class="value">0</span>; <span class="property">transform</span>: <span class="value">translateY(20px)</span>; }
   <span class="selector">to</span> { <span class="property">opacity</span>: <span class="value">1</span>; <span class="property">transform</span>: <span class="value">translateY(0)</span>; }
 }
 <span class="selector">.card</span> {
-  <span class="property">animation</span>: <span class="value">fadeIn 0.6s ease forwards</span>;
+  <span class="property">animation</span>: <span class="value">fadeIn 0.6s ease 0s 1 normal forwards</span>;
 }
 
-<span class="comment">/* 2D Transform */</span>
-<span class="selector">.rotate</span> { <span class="property">transform</span>: <span class="value">rotate(45deg)</span>; }
-<span class="selector">.scale</span> { <span class="property">transform</span>: <span class="value">scale(1.1)</span>; }
-
-<span class="comment">/* 3D Transform */</span>
-<span class="selector">.flip</span> { <span class="property">transform</span>: <span class="value">perspective(600px) rotateY(180deg)</span>; }</code></pre>
+<span class="comment">/* 2D & 3D Transforms */</span>
+<span class="selector">.rotate</span> { <span class="property">transform</span>: <span class="value">rotate(45deg)</span>; <span class="property">transform-origin</span>: <span class="value">center</span>; }
+<span class="selector">.scale</span>  { <span class="property">transform</span>: <span class="value">scale(1.1)</span>; }
+<span class="selector">.flip</span>   {
+  <span class="property">transform</span>: <span class="value">perspective(600px) rotateY(180deg) rotateX(10deg)</span>;
+  <span class="property">transform-style</span>: <span class="value">preserve-3d</span>;
+  <span class="property">backface-visibility</span>: <span class="value">hidden</span>;
+}</code></pre>
       </div>
+      <p class="text-muted"><strong>CBLM 3D Transform Methods:</strong> <code>translate3d(x,y,z)</code>, <code>scale3d(x,y,z)</code>, <code>rotate3d(x,y,z,angle)</code>, <code>rotateX()</code>/<code>Y()</code>/<code>Z()</code>, <code>matrix3d(16 values)</code>, <code>perspective(n)</code>, plus <code>perspective-origin</code>.</p>
 
       <h2 id="element3"><span class="icon">📱</span> Element 3: Responsive Design with Media Queries</h2>
 
@@ -230,7 +264,23 @@
 <span class="selector">img</span> {
   <span class="property">max-width</span>: <span class="value">100%</span>;      <span class="comment">/* Flexible images */</span>
   <span class="property">height</span>: <span class="value">auto</span>;
+}
+
+<span class="comment">/* Media types (all, screen, print, speech) & logical operators (and, not, only) */</span>
+<span class="keyword">@media</span> <span class="value">screen</span> and (<span class="property">max-width</span>: <span class="value">768px</span>) and (<span class="property">orientation</span>: <span class="value">landscape</span>) {
+  <span class="selector">body</span> { <span class="property">font-size</span>: <span class="value">0.95rem</span>; }
+}
+<span class="keyword">@media</span> <span class="value">print</span> {
+  <span class="selector">.sidebar, .header</span> { <span class="property">display</span>: <span class="value">none</span>; }
 }</code></pre>
+      </div>
+      <div class="pc-card">
+        <h4>Media Query Types, Features & Content Prioritization (CBLM LO3)</h4>
+        <ul>
+          <li><strong>Media Types:</strong> <code>all</code> (all devices), <code>screen</code> (monitors/phones/tablets), <code>print</code> (print preview/PDF), <code>speech</code> (screen readers). Also linkable via HTML <code>&lt;link rel="stylesheet" media="screen and (max-width:600px)" href="small.css"&gt;</code>.</li>
+          <li><strong>Media Features:</strong> <code>width</code> (<code>min-width</code>/<code>max-width</code>), <code>height</code>, <code>orientation</code> (<code>portrait</code>/<code>landscape</code>), <code>aspect-ratio</code>, <code>resolution</code> (HiDPI/Retina).</li>
+          <li><strong>7-Step Responsive Strategy:</strong> Mobile-first → Fluid grids (<code>%</code>, <code>rem</code>) → Responsive typography → Flexible images → Breakpoint media queries → <strong>Content prioritization</strong> on smaller screens → Multi-device testing.</li>
+        </ul>
       </div>
 
       <h2 id="element4"><span class="icon">🔲</span> Element 4: CSS Grid System</h2>
@@ -275,21 +325,43 @@
 }</code></pre>
       </div>
 
-      <h2 id="element5"><span class="icon">🏗️</span> Element 5: CSS Frameworks</h2>
+      <div class="info-box">
+        <div class="info-box-title">📐 CBLM CSS Grid Track Math & Alignment (Module 3 LO4)</div>
+        <ul>
+          <li><strong><code>fr</code> Unit Calculation:</strong> For <code>grid-template-columns: 3rem 25% 1fr 2fr</code>, <code>1fr = (Grid Width − 3rem − 25%) / 3</code> (distributing remaining space proportionally).</li>
+          <li><strong><code>minmax()</code> & <code>repeat()</code>:</strong> Example <code>grid-template-columns: 30px repeat(3, minmax(150px, 1fr)) 30px;</code>.</li>
+          <li><strong>Container Alignment:</strong> <code>justify-items</code> aligns items horizontally (inline axis); <code>align-items</code> aligns vertically (block axis); <code>grid-template</code> shorthand sets rows / columns together.</li>
+        </ul>
+      </div>
+
+      <h2 id="element5"><span class="icon">⚙️</span> Element 5: Configure CSS Frameworks (CBLM Mod 6 LO1–LO2)</h2>
+      <p>Front-end frameworks provide pre-written, cross-browser HTML, CSS, and JS grids/components enabling <strong>accelerated development, low code, easy maintenance, mobile-first responsiveness, and rapid prototyping</strong>.</p>
 
       <div class="table-wrapper">
         <table>
-          <thead><tr><th>Framework</th><th>Approach</th><th>Best For</th></tr></thead>
+          <thead><tr><th>Framework</th><th>Approach</th><th>Strengths & Best Use Cases (CS V2 & CBLM Mod 6)</th></tr></thead>
           <tbody>
-            <tr><td><strong>Bootstrap</strong></td><td>Component-based, responsive grid</td><td>Rapid prototyping, admin panels ⭐</td></tr>
-            <tr><td><strong>Tailwind CSS</strong></td><td>Utility-first classes</td><td>Custom designs with speed ⭐</td></tr>
-            <tr><td><strong>Foundation</strong></td><td>Responsive framework</td><td>Enterprise-level projects</td></tr>
-            <tr><td><strong>Material UI</strong></td><td>Google's design system</td><td>Material Design-based apps</td></tr>
+            <tr><td><strong>Bootstrap (5.x)</strong></td><td>Component-based, 12-col Grid</td><td>Pre-styled accessible UI kit (Navbar, Modal, Accordion, Card), CDN/npm install, rapid admin & business sites ⭐</td></tr>
+            <tr><td><strong>Tailwind CSS</strong></td><td>Utility-first classes</td><td>Compose bespoke designs directly in HTML; JIT removes unused CSS for minimal production bundles ⭐</td></tr>
+            <tr><td><strong>Zurb Foundation</strong></td><td>Modular &amp; Sass-based</td><td>Enterprise responsive grid, strong ARIA accessibility focus, modular component imports</td></tr>
+            <tr><td><strong>Material UI / Materialize</strong></td><td>Google Material Design</td><td>Elevation shadows, Sass variables, ripples & Material React/JS UI components</td></tr>
+            <tr><td><strong>Mobile & Full-Stack JS Frameworks (CBLM Context)</strong></td><td>Ecosystem tools</td><td><strong>Ionic</strong> (Angular/React mobile + Capacitor/PWA), <strong>Meteor</strong> (full-stack reactive JS + MongoDB), <strong>Sencha Ext JS</strong> (enterprise data grids).</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h2 id="bootstrap"><span class="icon">🅱️</span> Bootstrap Example</h2>
+      <div class="pc-card">
+        <h4>Integrating & Customizing CSS Frameworks (PC 5.1–5.4)</h4>
+        <ul>
+          <li><strong>Method 1 — CDN (Quick Setup):</strong> Link Bootstrap 5.3.0 CSS in <code>&lt;head&gt;</code> and <code>bootstrap.bundle.min.js</code> (includes Popper) before <code>&lt;/body&gt;</code>. <em>(CBLM also documents Bootstrap 5.1.1 with SRI <code>integrity</code> hashes.)</em></li>
+          <li><strong>Method 2 — Local Download / npm:</strong> Download Bootstrap CSS/JS ZIP (or install via <code>npm install bootstrap</code>), link locally, and ensure semantic HTML5 compatibility.</li>
+          <li><strong>Customizing Safely:</strong> Never edit core <code>bootstrap.min.css</code> directly — load a separate <code>custom.css</code> <em>after</em> Bootstrap CSS to override colors/fonts/buttons, or customize Sass variables.</li>
+        </ul>
+      </div>
+
+      <h2 id="element6"><span class="icon">🏗️</span> Element 6: Design Web Pages Using CSS Frameworks</h2>
+
+      <h2 id="bootstrap"><span class="icon">🅱️</span> Bootstrap Grid, Setup & Utilities Example</h2>
       <div class="code-block">
         <div class="code-block-header"><span class="code-block-lang">HTML</span><button class="code-block-copy">📋 Copy</button></div>
         <pre><code><span class="comment">&lt;!-- Bootstrap CDN Link --&gt;</span>
@@ -321,32 +393,51 @@
   <span class="tag">&lt;button</span> <span class="attr">class</span>=<span class="val">"navbar-toggler"</span> <span class="attr">data-bs-toggle</span>=<span class="val">"collapse"</span> <span class="attr">data-bs-target</span>=<span class="val">"#navMenu"</span><span class="tag">&gt;</span>
     <span class="tag">&lt;span</span> <span class="attr">class</span>=<span class="val">"navbar-toggler-icon"</span><span class="tag">&gt;&lt;/span&gt;</span>
   <span class="tag">&lt;/button&gt;</span>
-<span class="tag">&lt;/nav&gt;</span></code></pre>
+<span class="comment">&lt;!-- Bootstrap Bundle JS (for Modals, Tooltips, Collapse, Carousel) --&gt;</span>
+<span class="tag">&lt;script</span> <span class="attr">src</span>=<span class="val">"https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"</span><span class="tag">&gt;&lt;/script&gt;</span></code></pre>
       </div>
 
-      <h2 id="components"><span class="icon">🧩</span> Framework Components Reference</h2>
+      <h2 id="components"><span class="icon">🧩</span> All 21 Framework Components Reference (CS V2 & CBLM Mod 6)</h2>
       <div class="table-wrapper">
         <table>
-          <thead><tr><th>Component</th><th>Bootstrap Class</th><th>Purpose</th></tr></thead>
+          <thead><tr><th>#</th><th>Component</th><th>Bootstrap Class / Attribute</th><th>Purpose</th></tr></thead>
           <tbody>
-            <tr><td>Navbar</td><td><code>.navbar</code></td><td>Responsive navigation bar</td></tr>
-            <tr><td>Modal</td><td><code>.modal</code></td><td>Popup dialog boxes</td></tr>
-            <tr><td>Carousel</td><td><code>.carousel</code></td><td>Image/content slider</td></tr>
-            <tr><td>Card</td><td><code>.card</code></td><td>Flexible content container</td></tr>
-            <tr><td>Accordion</td><td><code>.accordion</code></td><td>Collapsible content panels</td></tr>
-            <tr><td>Toast</td><td><code>.toast</code></td><td>Small notification popup</td></tr>
-            <tr><td>Offcanvas</td><td><code>.offcanvas</code></td><td>Slide-out sidebar panel</td></tr>
-            <tr><td>Tooltip</td><td><code>data-bs-toggle="tooltip"</code></td><td>Hover information text</td></tr>
-            <tr><td>Dropdown</td><td><code>.dropdown</code></td><td>Toggle menu lists</td></tr>
-            <tr><td>Progress Bar</td><td><code>.progress</code></td><td>Visual progress indicator</td></tr>
-            <tr><td>Alert</td><td><code>.alert</code></td><td>Status/feedback messages</td></tr>
-            <tr><td>Badge</td><td><code>.badge</code></td><td>Small labels/counts</td></tr>
-            <tr><td>Buttons</td><td><code>.btn .btn-primary</code></td><td>Action buttons with variants</td></tr>
+            <tr><td>1</td><td><strong>Forms</strong></td><td><code>&lt;form&gt;</code>, <code>.mb-3</code>, <code>.form-label</code></td><td>Structured accessible user input layout & validation</td></tr>
+            <tr><td>2</td><td><strong>Navbar</strong></td><td><code>.navbar</code>, <code>.navbar-expand-lg</code></td><td>Responsive top navigation bar with collapse toggle</td></tr>
+            <tr><td>3</td><td><strong>Modals</strong></td><td><code>.modal</code>, <code>data-bs-toggle="modal"</code></td><td>Dialog popup overlay (<code>$('#myModal').modal('show')</code> in jQuery)</td></tr>
+            <tr><td>4</td><td><strong>Carousels</strong></td><td><code>.carousel .slide</code></td><td>Image/content slideshow with indicators & controls</td></tr>
+            <tr><td>5</td><td><strong>Tooltips</strong></td><td><code>data-bs-toggle="tooltip" title="..."</code></td><td>Small hover/focus informational hint box</td></tr>
+            <tr><td>6</td><td><strong>Nav Tabs / Pills</strong></td><td><code>.nav .nav-tabs</code>, <code>.nav-pills</code></td><td>Tabbed navigation switching content panes</td></tr>
+            <tr><td>7</td><td><strong>Accordion</strong></td><td><code>.accordion .accordion-item</code></td><td>Vertically collapsing expandable content panels</td></tr>
+            <tr><td>8</td><td><strong>Card</strong></td><td><code>.card .card-body .card-title</code></td><td>Flexible bordered content container</td></tr>
+            <tr><td>9</td><td><strong>Toast</strong></td><td><code>.toast</code></td><td>Lightweight non-blocking push notification</td></tr>
+            <tr><td>10</td><td><strong>Collapse</strong></td><td><code>.collapse</code>, <code>data-bs-toggle="collapse"</code></td><td>Toggle visibility of arbitrary content containers</td></tr>
+            <tr><td>11</td><td><strong>Offcanvas</strong></td><td><code>.offcanvas</code></td><td>Slide-in hidden sidebar/drawer panel</td></tr>
+            <tr><td>12</td><td><strong>Buttons</strong></td><td><code>.btn .btn-primary .btn-outline-*</code></td><td>Styled action buttons across semantic states</td></tr>
+            <tr><td>13</td><td><strong>Input Field</strong></td><td><code>.form-control</code></td><td>Text, email, password, select &amp; textarea inputs</td></tr>
+            <tr><td>14</td><td><strong>Checkbox</strong></td><td><code>.form-check .form-check-input</code></td><td>Multi-select styled checkboxes</td></tr>
+            <tr><td>15</td><td><strong>Radio Button</strong></td><td><code>.form-check-input[type="radio"]</code></td><td>Single-select radio option controls</td></tr>
+            <tr><td>16</td><td><strong>Dropdown</strong></td><td><code>.dropdown .dropdown-menu</code></td><td>Contextual toggleable action/link menu</td></tr>
+            <tr><td>17</td><td><strong>Toggle (Switch)</strong></td><td><code>.form-check.form-switch</code></td><td>On/off pill toggle switch &amp; button toggles</td></tr>
+            <tr><td>18</td><td><strong>Progress Bar</strong></td><td><code>.progress .progress-bar</code></td><td>Visual completion meter</td></tr>
+            <tr><td>19</td><td><strong>Alert</strong></td><td><code>.alert .alert-success .alert-danger</code></td><td>Contextual banner status & feedback message</td></tr>
+            <tr><td>20</td><td><strong>Badges</strong></td><td><code>.badge .bg-secondary</code></td><td>Compact count/status indicator pills</td></tr>
+            <tr><td>21</td><td><strong>Tables</strong></td><td><code>.table .table-striped .table-responsive</code></td><td>Responsive striped/bordered data tables (use <code>.img-fluid</code> for responsive images)</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h2 id="element6"><span class="icon">🧪</span> Element 6: Testing & Optimization</h2>
+      <h2 id="mockups"><span class="icon">🧪</span> Mockup Creation, User Testing & Presentation (CBLM Mod 6 LO3)</h2>
+      <div class="pc-card">
+        <h4>7-Step Bootstrap Mockup Workflow & Research Methods</h4>
+        <ol>
+          <li><strong>Build Mockup:</strong> Identify requirements → Plan grid structure (<code>.container</code> / <code>.row</code> / <code>.col</code>) → Assemble components → Customize CSS/JS → Test breakpoints → Iterate.</li>
+          <li><strong>Test & Gather Feedback:</strong> Conduct <strong>Usability Testing</strong> (moderated/unmoderated task observation), <strong>A/B Split Testing</strong> (compare 2 variations with live metrics), <strong>Remote Testing</strong>, <strong>Contextual Inquiry</strong> (observing users in real environments), and <strong>User Surveys</strong> (Google Forms / SurveyMonkey).</li>
+          <li><strong>Present to Stakeholders:</strong> Share clickable prototypes (Figma/XD/InVision), walk through a visual presentation deck explaining design rationale, run live Design Critiques, and document decisions (Miro/docs).</li>
+        </ol>
+      </div>
+
+      <h2 id="element7"><span class="icon">🚀</span> Element 7: Test and Optimize Design</h2>
 
       <div class="table-wrapper">
         <table>
@@ -362,19 +453,81 @@
         </table>
       </div>
 
-      <h2 id="evidence"><span class="icon">📊</span> Evidence Guide</h2>
+      <h2 id="cblm-tasks"><span class="icon">📋</span> Practical Task & Job Sheets (CBLM Modules 3 & 6)</h2>
+      <p>Complete all hands-on practical exercises from <strong>CBLM Module 3 (CSS)</strong> and <strong>CBLM Module 6 (Front-End Framework)</strong>:</p>
+
       <div class="accordion">
+        <div class="accordion-item open">
+          <div class="accordion-header"><span>Module 3 Task Sheet 1.1 & Job Sheet 2.1: Setup & Apply CSS Styling</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objectives:</strong> Set up an HTML/CSS project and style layouts using selectors, typography, colors, Box Model, positioning, Flexbox, and interactive link/button states.</p>
+            <ol>
+              <li>Create project directory with <code>index.html</code> and <code>styles.css</code>; link CSS in <code>&lt;head&gt;</code> using <code>&lt;link rel="stylesheet" href="styles.css"&gt;</code>.</li>
+              <li>Style headings and paragraphs (<code>font-family</code>, <code>font-size</code>, <code>font-weight</code>, backgrounds) and apply Box Model properties (<code>padding</code>, <code>border</code>, <code>margin</code>).</li>
+              <li>Apply element, class, ID, and attribute selectors; arrange layout blocks using <code>position</code>, <code>display</code>, <code>float</code>, or Flexbox.</li>
+              <li>Style link states (<code>:visited</code>, <code>:hover</code>, <code>:active</code>) and buttons; inspect/debug in Browser DevTools and remove redundant rules.</li>
+            </ol>
+          </div></div>
+        </div>
+
         <div class="accordion-item">
+          <div class="accordion-header"><span>Module 3 Job Sheet 3.1: Implement Responsive Approach with Media Queries</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objective:</strong> Build a responsive webpage using breakpoints, relative units, and touch-friendly UI tested across real devices.</p>
+            <ol>
+              <li>Create base HTML/CSS layout, then add mobile media query breakpoints (<code>max-width: 576px</code>) adjusting font sizes, padding, and columns.</li>
+              <li>Add tablet (<code>768px</code>) and desktop (<code>992px+</code>) breakpoints; replace fixed pixel sizes with relative units (<code>%</code>, <code>em</code>, <code>rem</code>).</li>
+              <li>Enlarge buttons/links for touchscreen ergonomics, test on smartphones/tablets/desktops, fix overflow issues, and document breakpoint rules.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Module 3 Job Sheet 4.1: Responsive Web Layout Using CSS Grid</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objective:</strong> Construct a multi-column responsive layout powered by CSS Grid tracks, grid lines, and responsive media queries.</p>
+            <ol>
+              <li>Create container <code>div</code> with <code>display: grid;</code> and define tracks using <code>grid-template-columns</code> / <code>grid-template-rows</code> (<code>fr</code>, <code>%</code>, <code>px</code>).</li>
+              <li>Position child grid items via <code>grid-column</code> and <code>grid-row</code> (or <code>grid-template-areas</code>) and add <code>gap</code> / <code>grid-gap</code> gutters.</li>
+              <li>Adjust grid columns inside media queries for mobile, tablet, and desktop views; test cross-browser and document Grid architecture.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Module 6 Job & Spec Sheets 2 & 3: Integrate Bootstrap & Web App UI Enhancement</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Hardware/Software Spec (Spec Sheets 2 & 3):</strong> Core i3 / 4 GB RAM PC, Chrome latest browser, High-speed internet, Photoshop/GIMP, VS Code.</p>
+            <ol>
+              <li><strong>Job Sheet 2 — Integrate Bootstrap:</strong> Review requirements and resolve conflicts → Read <code>getbootstrap.com/docs/</code> → Link Bootstrap 5 CSS/JS via CDN or local download → Convert layout to 12-column grid (<code>.container</code>, <code>.row</code>, <code>.col-*</code>) + navbar/buttons/forms → Add custom brand CSS overrides without modifying core Bootstrap → Test cross-browser and document.</li>
+              <li><strong>Job Sheet 3 — Web Application UI Enhancement:</strong> Audit codebase → Integrate Bootstrap cards, modals, navbars, forms & alerts → Design responsive mockup in Figma/XD/Sketch → Test UI interactivity and breakpoints → Present finalized mockup to stakeholders for feedback and sign-off.</li>
+            </ol>
+          </div></div>
+        </div>
+      </div>
+
+      <h2 id="evidence"><span class="icon">📊</span> Evidence Guide (CS V2 Specification)</h2>
+      <div class="accordion">
+        <div class="accordion-item open">
           <div class="accordion-header"><span>Critical Aspects of Competency</span><span class="arrow">▼</span></div>
           <div class="accordion-body"><div class="accordion-body-inner">
             <ul>
               <li>Correctly interpreted and applied CSS syntax, selectors, and styles</li>
-              <li>Implemented responsive web design using media queries</li>
+              <li>Implemented responsive web design using media queries and layout techniques</li>
               <li>Used CSS Grid to build flexible and structured layouts</li>
-              <li>Integrated and configured a CSS framework</li>
-              <li>Applied transitions, animations, and transform properties</li>
-              <li>Validated and tested designs across multiple devices and browsers</li>
-              <li>Optimized CSS-based web page performance</li>
+              <li>Integrated and configured a CSS framework (Bootstrap/Tailwind) for structured design</li>
+              <li>Applied transitions, animations, and 2D/3D transform properties</li>
+              <li>Validated and tested web designs across multiple devices and browsers (Chrome, Firefox, Safari, Edge)</li>
+              <li>Optimized CSS-based web page performance (minification, lazy loading, Lighthouse, unused CSS removal)</li>
+            </ul>
+          </div></div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Underpinning Knowledge & Assessment Methods</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ul>
+              <li><strong>Knowledge:</strong> CSS cascade/specificity, inline/internal/external CSS, selectors vs properties, Box Model & positioning, media queries & breakpoints, CSS frameworks (Bootstrap/Tailwind), cross-browser testing, CSS performance optimization.</li>
+              <li><strong>Assessment Methods:</strong> Practical Demonstration + Oral Questioning, Written Test, and Portfolio review of responsive/framework web pages.</li>
             </ul>
           </div></div>
         </div>
@@ -911,6 +1064,133 @@
         <div class="qa-question"><span class="qa-qnum">Q12:</span> Compare the architectural pros and cons of Vanilla CSS vs Bootstrap vs Tailwind CSS for production enterprise websites.</div>
         <div class="qa-answer">
           <p><strong>1. Vanilla CSS with Modern Architecture (CSS Modules / Custom Properties):</strong></p><ul><li><em>Pros:</em> Zero build step or runtime dependencies; 100% bespoke control over styling; minimal file size.</li><li><em>Cons:</em> Requires disciplined naming conventions (BEM) to avoid specificity wars; slower initial prototyping speed.</li></ul><p><strong>2. Bootstrap 5:</strong></p><ul><li><em>Pros:</em> Instant out-of-the-box pre-styled accessible components (Modals, Navbars, Carousels, Forms); highly standardized across large teams; 12-column grid.</li><li><em>Cons:</em> Can produce generic 'Bootstrap look' unless heavily customized; overriding Sass variables requires build tooling.</li></ul><p><strong>3. Tailwind CSS:</strong></p><ul><li><em>Pros:</em> Maximum development velocity without leaving HTML; zero unused CSS in production via JIT purging; fully consistent design tokens (spacing, colors, typography).</li><li><em>Cons:</em> HTML class attribute clutter; steep initial learning curve for utility class names; requires Node.js build pipeline.</li></ul>
+        </div>
+      </div>
+
+      <h2 id="self-checks"><span class="icon">✅</span> CBLM Self-Checks & Answer Keys (Modules 3 & 6)</h2>
+      <p>Official questionnaires and answer keys from <strong>CBLM Module 3 (CSS)</strong> and <strong>CBLM Module 6 (Front-End Framework)</strong>:</p>
+
+      <div class="accordion">
+        <div class="accordion-item open">
+          <div class="accordion-header"><span>Module 3 Self-Check 1: Interpret CSS (10 Q&As)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li><strong>What does CSS stand for?</strong> Cascading Style Sheets.</li>
+              <li><strong>What is the purpose of CSS?</strong> Describes presentation and formatting of HTML/XML documents (layout, colors, fonts, animations).</li>
+              <li><strong>Three ways to include CSS in HTML?</strong> Inline CSS, internal/embedded CSS, and external CSS.</li>
+              <li><strong>Difference between class and ID selectors?</strong> Class targets multiple elements (<code>.card</code>); ID targets one unique element (<code>#header</code>).</li>
+              <li><strong>Select all <code>&lt;a&gt;</code> inside a <code>&lt;div&gt;</code>?</strong> Descendant selector: <code>div a</code>.</li>
+              <li><strong>Select element with ID "my-element"?</strong> ID selector: <code>#my-element</code>.</li>
+              <li><strong>What is the CSS Box Model?</strong> Concept describing layout/spacing via content, padding, border, and margin.</li>
+              <li><strong>Center a block-level element horizontally?</strong> Set left/right margins to <code>auto</code> with a defined width.</li>
+              <li><strong>Apply multiple CSS classes to an element?</strong> Separate class names with spaces inside <code>class="..."</code>.</li>
+              <li><strong>Specify a font-family in CSS?</strong> <code>font-family: Arial, sans-serif;</code>.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Module 3 Self-Check 2: Apply CSS (10 Q&As)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li><strong>Purpose of CSS in web development?</strong> Styling and formatting HTML elements to control visual appearance.</li>
+              <li><strong>How to create a CSS file?</strong> Save a plain text file with a <code>.css</code> extension containing CSS rules.</li>
+              <li><strong>Integrate CSS into HTML?</strong> Use <code>&lt;link rel="stylesheet" type="text/css" href="..."&gt;</code> in <code>&lt;head&gt;</code>.</li>
+              <li><strong>Four components of CSS Box Model?</strong> Content, padding, border, and margin.</li>
+              <li><strong>What does <code>position</code> control?</strong> Element positioning method (<code>static</code>, <code>relative</code>, <code>absolute</code>, <code>fixed</code>, <code>sticky</code>).</li>
+              <li><strong>Purpose of CSS transitions?</strong> Smooth animations over a duration when CSS property values change.</li>
+              <li><strong>What are CSS gradients used for?</strong> Smooth color blends between two or more colors for backgrounds/effects.</li>
+              <li><strong>Apply 2D transform in CSS?</strong> Use <code>transform</code> with <code>translate()</code>, <code>rotate()</code>, <code>scale()</code>.</li>
+              <li><strong>What does <code>@keyframes</code> define?</strong> Intermediate animation states/keyframes across progression percentages.</li>
+              <li><strong>Control duration of a CSS animation?</strong> Use the <code>animation-duration</code> property.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Module 3 Self-Check 3: Responsive Approach (10 Q&As)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li><strong>What is a responsive layout?</strong> Design approach adapting to different screen sizes/devices for optimal UX.</li>
+              <li><strong>Why is responsive design important?</strong> Ensures usability and accessibility across phones, tablets, and desktops.</li>
+              <li><strong>What are media queries?</strong> CSS rules applying conditional styles based on viewport/device characteristics.</li>
+              <li><strong>How do media queries work?</strong> Evaluate features like screen width, height, and orientation to apply matching styles.</li>
+              <li><strong>What is mobile-first approach?</strong> Designing/coding for mobile first, then progressively enhancing larger screens.</li>
+              <li><strong>What are fluid grids?</strong> Flexible layouts using relative units that resize proportionally with screen width.</li>
+              <li><strong>Handle different screen resolutions?</strong> Use the <code>resolution</code> media feature to target pixel densities.</li>
+              <li><strong>Purpose of breakpoints?</strong> Viewport thresholds where layout reorganizes to fit different screen sizes cleanly.</li>
+              <li><strong>Target specific devices?</strong> Combine media types and multiple feature conditions with logical operators (<code>and</code>).</li>
+              <li><strong>Role of content prioritization?</strong> Keeps critical info prominent on small screens while deferring/hiding secondary elements.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Module 3 Self-Check 4: Use CSS Grid (10 Q&As)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li><strong>What is CSS Grid?</strong> Two-dimensional layout system for rows and columns on a webpage.</li>
+              <li><strong>Define a Grid container?</strong> Apply <code>display: grid;</code> (or <code>inline-grid</code>) to the parent container.</li>
+              <li><strong>Specify column/row sizes?</strong> Use <code>grid-template-columns</code> and <code>grid-template-rows</code>.</li>
+              <li><strong>Purpose of <code>grid-gap</code> (<code>gap</code>)?</strong> Creates uniform gutters between grid rows and columns.</li>
+              <li><strong>Place items in specific cells?</strong> Use <code>grid-column</code> and <code>grid-row</code> line properties.</li>
+              <li><strong><code>grid-template-areas</code> vs <code>grid-template-columns</code>?</strong> Areas defines named visual grid regions; columns defines track widths.</li>
+              <li><strong>Create a responsive CSS Grid?</strong> Combine flexible units (<code>%</code>, <code>fr</code>, <code>minmax</code>) with media queries.</li>
+              <li><strong>Purpose of <code>justify-items</code> & <code>align-items</code>?</strong> Horizontal (inline axis) and vertical (block axis) item alignment.</li>
+              <li><strong>Create a nested grid?</strong> Set <code>display: grid;</code> on a grid item so its children form a sub-grid.</li>
+              <li><strong>Browser compatibility notes?</strong> Supported across all modern browsers; legacy IE needed <code>-ms-grid</code> fallbacks.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Module 6 Self-Check 1: Responsive Websites & Frameworks (10 Q&As)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li><strong>What is a Front-End Framework?</strong> Collection of pre-written code and tools simplifying and speeding up UI creation.</li>
+              <li><strong>Why use one?</strong> Saves time, improves efficiency, ensures consistency, and adds advanced features.</li>
+              <li><strong>What is Ext JS?</strong> Sencha's JavaScript framework for data-heavy, scalable enterprise web applications.</li>
+              <li><strong>Popular Front-End Frameworks highlighted in CBLM?</strong> Sencha Ext JS, React, Angular, Vue, and Svelte.</li>
+              <li><strong>Benefits for web development?</strong> Faster development, easier maintenance, scalability, and better UX.</li>
+              <li><strong>Key advantages in responsive design?</strong> Efficient dev, standardized components, cross-browser support, community, rapid prototyping.</li>
+              <li><strong>How do frameworks handle cross-browser issues?</strong> By providing built-in CSS resets/normalizations, vendor handling, and polyfills <em>(note: printed Answer Key 1 #7 stops mid-sentence in the source PDF)</em>.</li>
+              <li><strong>Concept & role of a responsive grid system?</strong> Pre-defined CSS classes organizing content into responsive rows/columns across screens.</li>
+              <li><strong>What is mobile-first approach?</strong> Designing for mobile devices first, then progressively enhancing for larger viewports.</li>
+              <li><strong>How do frameworks speed up prototyping?</strong> Pre-built UI components, templates, and utilities enable rapid iteration and feedback.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Module 6 Self-Checks 2 & 3: Bootstrap Components & Layouts (20 Items)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Self-Check 2 MCQs (Official Key):</strong></p>
+            <ol>
+              <li>What is Bootstrap? — <strong>b) A front-end framework</strong></li>
+              <li>Popular feature of Bootstrap? — <strong>a) Responsive design capabilities</strong></li>
+              <li>Purpose of Bootstrap's grid system? — <strong>a) To create responsive layouts</strong></li>
+              <li>How to customize Bootstrap styles? — <strong>c) Using a separate CSS file to override Bootstrap styles</strong></li>
+              <li>HTML element for Bootstrap navbar? — <strong>a) <code>&lt;nav&gt;</code></strong></li>
+              <li>Class for responsive images? — <strong>d) <code>.img-fluid</code></strong></li>
+              <li>How to add a Bootstrap modal dialog? — <strong>b) Adding the <code>.modal</code> class to a <code>&lt;div&gt;</code></strong></li>
+              <li>Class for mobile-friendly responsive table? — <strong>a) <code>.table-responsive</code></strong></li>
+              <li>How to create a responsive carousel? — <strong>b) Adding the <code>.carousel</code> class to a <code>&lt;div&gt;</code></strong></li>
+              <li>Class for progress bar? — <strong>a) <code>.progress-bar</code></strong></li>
+            </ol>
+            <p><strong>Self-Check 3 Short Q&amp;As (Official Key):</strong></p>
+            <ol>
+              <li><strong>Purpose of Bootstrap grid?</strong> Divides pages into responsive rows and columns.</li>
+              <li><strong>Two input/validation components?</strong> <code>&lt;input&gt;</code> controls and <code>&lt;form&gt;</code> validation classes.</li>
+              <li><strong>Collapsible section attributes?</strong> <code>data-toggle="collapse"</code> (<code>data-bs-toggle</code> in BS5) and target selector.</li>
+              <li><strong>Display tabbed content?</strong> Tabs component (<code>.nav-tabs</code>).</li>
+              <li><strong>Responsive navbar?</strong> Bootstrap Navbar component with responsive wrap classes and toggle button.</li>
+              <li><strong>Purpose of Modal component?</strong> Displays dialog/popup windows over the page for info or user input.</li>
+              <li><strong>Add a tooltip?</strong> Set tooltip toggle attribute and <code>title</code> text (+ JS initialization).</li>
+              <li><strong>Create an image carousel?</strong> Use Bootstrap Carousel HTML structure with indicators, slides, and <code>.carousel</code> classes.</li>
+              <li><strong>Purpose of Jumbotron component?</strong> Prominent hero banner highlighting key page content.</li>
+              <li><strong>Table with striped rows?</strong> Apply the <code>.table-striped</code> class to <code>&lt;table&gt;</code>.</li>
+            </ol>
+          </div></div>
         </div>
       </div>
 

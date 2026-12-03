@@ -50,6 +50,7 @@
       <a href="#cblm-tasks">Practical Task & Job Sheets</a>
       <a href="#exam-prep">Exam Question Bank & MCQs</a>
       <a href="#self-checks">CBLM Self-Checks & Answer Keys</a>
+      <a href="#cms-legacy">Legacy CBLM Mod 7: CMS</a>
       <a href="#evidence">Evidence Guide</a>
     </nav>
   </aside>
@@ -1787,6 +1788,52 @@ ErrorDocument 403 /403.html</code></pre><p><strong>Impact:</strong> <code>Option
             <p><strong>4. Which database management system is widely used for storing and managing structured relational data?</strong><br>Answer: <strong>a) MySQL</strong></p>
             <p><strong>5. Which type of API allows clients to request specific data fields and shape the response?</strong><br>Answer: <strong>c) GraphQL API</strong></p>
             <p><strong>6. Which tool is commonly used for managing NoSQL databases?</strong><br>Answer: <strong>c) MongoDB</strong></p>
+          </div></div>
+        </div>
+      </div>
+
+      <!-- ===================================================================
+           LEGACY CBLM MODULE 7 REFERENCE: WORKING WITH CMS
+           =================================================================== -->
+      <h2 id="cms-legacy"><span class="icon">🧩</span> Legacy Reference: CBLM Module 7 — Working with CMS (<code>CBLM-ICT-WD-07-L3-EN-V1</code>)</h2>
+      <div class="info-box">
+        <div class="info-box-title">ℹ️ Curriculum Evolution Note (Deleted in CS V2)</div>
+        <p><strong>Work with CMS</strong> (<code>CBLM-ICT-WD-07-L3-EN-V1</code> / <code>OU-ICT-WD-07-L3-V1</code>, 48 Hours) was part of the V1 CBLM package alongside WordPress/CMS environment tools, but was <strong>removed from <code>CS-ICT-WD-L3-EN-V2</code></strong> during the December 2024 workshop revision. We preserve its core WordPress/XAMPP installation guides, Job Sheets, and Self-Checks here for learners studying V1 CBLMs alongside Unit 5's CMS introduction.</p>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-item">
+          <div class="accordion-header"><span>LO1–LO3 Overview: CMS Platforms, WordPress Manual/XAMPP Install, Astra/Hestia Themes</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ul>
+              <li><strong>Popular CMS Platforms:</strong> <strong>WordPress</strong> (user-friendly dashboard, plugins, WooCommerce/SEO), <strong>Drupal</strong> (modular nodes, taxonomies, high security for enterprise/government), and <strong>Joomla!</strong> (templates, modules, multilingual SMB sites). Core advantages: separation of content from design, database storage, multi-user role collaboration.</li>
+              <li><strong>Manual &amp; Local WordPress Setup (PHP ≥ 7.4, MySQL ≥ 5.7 / MariaDB ≥ 10.3):</strong>
+                <ol>
+                  <li>Start <strong>Apache &amp; MySQL</strong> in XAMPP Control Panel → open <code>http://localhost/phpmyadmin</code> → create database (e.g., <code>wordpress</code>, collation <code>utf8mb4_general_ci</code>) and grant user privileges.</li>
+                  <li>Extract WordPress into <code>htdocs/wordpress/</code> (or upload via FTP).</li>
+                  <li>Copy <code>wp-config-sample.php</code> → <code>wp-config.php</code> and set <code>DB_NAME</code>, <code>DB_USER</code>, <code>DB_PASSWORD</code>, and <code>DB_HOST</code> (<code>localhost</code>).</li>
+                  <li>Visit <code>http://localhost/wordpress/wp-admin/install.php</code> to set Site Title, admin credentials, and complete installation.</li>
+                </ol>
+              </li>
+              <li><strong>Themes &amp; Plugins:</strong> Install themes via <em>Appearance → Themes → Add New</em> (directory search e.g. <strong>Astra</strong>, or <em>Upload Theme</em> ZIP e.g. <code>hestia.3.0.21.zip</code>), configure <em>Customize</em>, Primary Menus, Widgets, and Static Home Page (<em>Settings → Reading → A static page</em>).</li>
+            </ul>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Module 7 Job Sheets 2 &amp; 3.1: Install WordPress on XAMPP &amp; Contact Form 7</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Job Sheet 2 — Install WordPress on XAMPP:</strong> Install XAMPP (Apache/MySQL/PHP/phpMyAdmin) → Start Apache &amp; MySQL → Create DB in phpMyAdmin → Extract WordPress to <code>htdocs</code> → Edit <code>wp-config.php</code> credentials → Complete <code>install.php</code> wizard &amp; verify admin login.</p>
+            <p><strong>Job Sheet 3.1 — Contact Form 7 Plugin:</strong> Log in to <code>/wp-admin</code> → Navigate to <em>Plugins → Add New</em> → Install &amp; Activate <strong>Contact Form 7</strong> → Edit the Basic Form fields → Save &amp; copy the generated shortcode → Paste shortcode into a Contact Page → Publish and verify test inquiry submission &amp; email delivery.</p>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Module 7 Self-Checks 1–3 &amp; Answer Keys (24 Official Items)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Self-Check 1 (Interpret CMS):</strong> (1) b. Manage digital content without technical knowledge • (2) a. Separation of content from design &amp; functionality • (3) a. Stored in a database • (4) c. WordPress • (5) a. User management, SEO, e-commerce • (6–10) Short Qs: Content/design separation keeps editing non-technical; DB stores/retrieves structured content; Popular platforms: WordPress, Joomla, Drupal; User roles &amp; permissions enable safe multi-user teamwork.</p>
+            <p><strong>Self-Check 2 (Configure CMS):</strong> (1) d. User-friendly interface • (2) c. Helps optimize for search engines • (3) b. Determine visual design &amp; layout • (4) d. Extensive plugin ecosystem • (5) a. WooCommerce • (6) b. Free. <em>(Note: Official Answer Key 2 also prints keys #7–#10 [7: c, 8: c wp-config DB settings, 9: a FTP client, 10: b wp-config.php] whose corresponding questions 7–10 were omitted on Self-Check Sheet 2 in the source PDF.)</em></p>
+            <p><strong>Self-Check 3 (WordPress Plugins &amp; Themes):</strong> (1) B. Appearance • (2) C. Appearance → Upload Theme • (3) C. Match theme with website requirements • (4) D. Create/manage navigation links • (5) B. Appearance (Widgets) • (6) C. Ensure changes meet requirements • (7) C. Page builder / static settings • (8) C. Search within Plugins section.</p>
           </div></div>
         </div>
       </div>

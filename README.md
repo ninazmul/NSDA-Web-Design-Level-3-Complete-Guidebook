@@ -69,6 +69,8 @@ The guidebook covers all **9 competency units** across **360 hours** of training
 | 8 | `OU-ICT-WD-05-L3-V2` | [Perform Design to Web](unit8-design-to-web.html) | 40 |
 | 9 | `OU-ICT-WD-06-L3-V2` | [Work with Core JavaScript](unit9-javascript.html) | 40 |
 
+> **CBLM Alignment:** Units 5–9 also synthesize practical tutorials, Task/Job/Spec Sheets, and Self-Check Answer Keys from **NSDA CBLM Modules 1–7** (`CBLM-ICT-WD-01` through `07`), including a legacy CMS/WordPress reference (CBLM Module 7, removed in CS V2) archived inside Unit 5.
+
 ---
 
 ## 📖 What's Inside Each Unit
@@ -83,6 +85,7 @@ Every unit page is packed with:
 ✅ Real-world scenarios relevant to web design careers
 ✅ Evidence Guide (Critical Aspects, Knowledge, Skills, Attitudes)
 ✅ Assessment Methods & requirements
+✅ CBLM Task Sheets, Job Sheets & Self-Check Answer Keys (Units 5–9)
 ✅ Previous / Next unit navigation
 ```
 
@@ -155,6 +158,7 @@ nsda-web-design-l3-guidebook/
 ├── unit7-css.html              # 🎯 Unit 7 — CSS & Frameworks (45 hrs)
 ├── unit8-design-to-web.html    # 🔨 Unit 8 — Design to Web (40 hrs)
 ├── unit9-javascript.html       # ⚡ Unit 9 — Core JavaScript (40 hrs)
+├── last-assessment.html        # 📝 Last Assessment — 70 Questions + Practical Jobs 1 & 2 (News Portal, Ecommerce, Word)
 │
 ├── styles.css                  # 🎨 Design system — themes, components, layout
 ├── script.js                   # ⚙️ Shared logic — theme, search, scroll, UI

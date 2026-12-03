@@ -27,23 +27,29 @@
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-title">On This Page</div>
     <nav class="sidebar-nav">
-      <a href="#overview">Overview</a>
-      <a href="#element1">1. HTML Structure</a>
+      <a href="#overview">Overview & CS Comparison</a>
+      <a href="#element1">1. HTML Structure & DHTML</a>
       <a href="#boilerplate">Boilerplate Code</a>
       <a href="#meta-tags">Meta Tags & SEO</a>
+      <a href="#entities-attrs">Entities & Attributes</a>
       <a href="#semantic">Semantic Elements</a>
-      <a href="#element2">2. Insert & Format Content</a>
+      <a href="#typography">Web & Print Typography</a>
+      <a href="#element2">2. Content, Columns & Media</a>
       <a href="#text-formatting">Text Formatting</a>
       <a href="#lists">Lists</a>
       <a href="#links">Hyperlinks</a>
       <a href="#tables">Tables</a>
-      <a href="#media">Multimedia</a>
-      <a href="#element3">3. Forms</a>
-      <a href="#input-types">Input Types</a>
-      <a href="#element4">4. Accessibility</a>
+      <a href="#multicolumn">Multicolumn Layout</a>
+      <a href="#graphics">HTML Graphics (SVG/Canvas)</a>
+      <a href="#media">Multimedia & Publishing</a>
+      <a href="#element3">3. Forms & Validation</a>
+      <a href="#input-types">Input Types & Attributes</a>
+      <a href="#element4">4. Accessibility & W3C</a>
       <a href="#aria">ARIA Roles</a>
+      <a href="#cblm-tasks">CBLM Task & Job Sheets</a>
       <a href="#evidence">Evidence Guide</a>
       <a href="#exam-prep">Exam Question Bank & MCQs</a>
+      <a href="#self-checks">CBLM Self-Checks & Keys</a>
     </nav>
   </aside>
 
@@ -52,18 +58,31 @@
 
       <div class="unit-header">
         <div class="unit-header-meta">
-          <span class="unit-badge badge-occupation">Occupation Unit</span>
-          <span class="unit-badge badge-hours">⏱ 60 Hours</span>
+          <span class="unit-badge badge-occupation">Occupation Unit 3</span>
+          <span class="unit-badge badge-hours">⏱ 60 Hours (Updated CS V2)</span>
         </div>
         <h1>Unit 6: Work with HTML</h1>
         <p class="unit-header-desc">
-          <strong>Unit Code:</strong> OU-ICT-WD-03-L3-V2<br>
-          This unit covers using HTML (HyperText Markup Language) to create structured, accessible, and standards-compliant web content, including semantic layouts, multimedia, forms, and W3C validation.
+          <strong>Current Unit Code:</strong> <code>OU-ICT-WD-03-L3-V2</code> | <strong>Standard:</strong> NSDA Level 3 Web Design (60 Hours)<br>
+          This module synthesizes the updated <strong>Competency Standard (CS-ICT-WD-L3-EN-V2)</strong> with the detailed tutorials, Web & Print Typography rules, Graphics/Media specs, Task/Job Sheets, and Self-Checks from the NSDA <strong>CBLM Module 2 (Code: <code>CBLM-ICT-WD-02-L3-EN-V1</code> — Working with HTML)</strong>.
         </p>
       </div>
 
-      <h2 id="overview"><span class="icon">📋</span> Overview</h2>
-      <p>HTML is the foundation of every web page. It defines the structure and content of your website — text, images, links, forms, and multimedia. This unit covers everything from basic document structure to advanced accessibility features.</p>
+      <h2 id="overview"><span class="icon">📋</span> Overview & CS vs. CBLM Version Analysis</h2>
+      <p>HTML (HyperText Markup Language) defines the structure and meaning of every webpage. Combining CS V2 and CBLM Module 2 gives you complete mastery from foundational entities and typography to semantic HTML5, accessible forms, and W3C standards compliance.</p>
+
+      <div class="info-box tip">
+        <div class="info-box-title">🔍 CS V2 (60 Hours) vs. CBLM Module 2 (35 Hours) Comparison</div>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Aspect</th><th>CBLM Module 2 (V1 — <code>OU-ICT-WD-02-L3-V1</code>, 35 hrs)</th><th>Current CS V2 (<code>OU-ICT-WD-03-L3-V2</code>, 60 hrs)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Scope Focus</strong></td><td>LO1 HTML & DHTML/Entities; LO2 Web & Print Typography; LO3 ~55 Tags, CSS Multicolumn, SVG/Canvas, Media & Publishing; LO4 Forms & Attributes</td><td>El 1 Structure & Root Meta Tags; El 2 Content, Tables & Media; El 3 Forms with Local Server Preview; El 4 Accessibility (ARIA, Tabindex, Screen Readers) & W3C Validation</td></tr>
+              <tr><td><strong>Guidebook Integration</strong></td><td colspan="2">Follows the <strong>60-hour CS V2 structure and ARIA/W3C validation depth</strong> while preserving all CBLM Module 2 lessons (DHTML, Entities, Typography rules, Multicolumn CSS, SVG/Canvas, Hosting/Publishing, Task Sheets 1–3, Job Sheet 4.1, and Self-Checks 1–4).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
 
       <h2 id="element1"><span class="icon">🏗️</span> Element 1: Create HTML Structure</h2>
 
@@ -100,6 +119,33 @@
         </table>
       </div>
 
+      <h2 id="entities-attrs"><span class="icon">🔤</span> DHTML, HTML Entities & Attributes (CBLM LO1 & LO3)</h2>
+      <div class="info-box">
+        <div class="info-box-title">⚡ Dynamic HTML (DHTML) Overview</div>
+        <p><strong>DHTML</strong> introduces <em>no new HTML tags</em> — it combines standard <strong>HTML + CSS + JavaScript</strong> (plus event handlers like <code>onclick</code>, <code>onmouseover</code>, <code>onmouseout</code> and asynchronous requests via <strong>AJAX / Fetch API / XMLHttpRequest</strong>) to manipulate <code>&lt;div&gt;</code>/<code>&lt;span&gt;</code> containers, styles, animations, and live content without reloading the page.</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>Entity</th><th>Symbol</th><th>Description & Usage</th><th>Entity</th><th>Symbol</th><th>Description & Usage</th></tr></thead>
+          <tbody>
+            <tr><td><code>&amp;lt;</code></td><td><code>&lt;</code></td><td>Less-than (<code>4 &amp;lt; 5</code>)</td><td><code>&amp;copy;</code></td><td><code>©</code></td><td>Copyright symbol</td></tr>
+            <tr><td><code>&amp;gt;</code></td><td><code>&gt;</code></td><td>Greater-than (<code>7 &amp;gt; 3</code>)</td><td><code>&amp;reg;</code> / <code>&amp;trade;</code></td><td><code>®</code> / <code>™</code></td><td>Registered / Trademark</td></tr>
+            <tr><td><code>&amp;amp;</code></td><td><code>&amp;</code></td><td>Ampersand (<code>AT&amp;amp;T</code>)</td><td><code>&amp;euro;</code> / <code>&amp;pound;</code> / <code>&amp;yen;</code></td><td><code>€ £ ¥</code></td><td>Currency symbols</td></tr>
+            <tr><td><code>&amp;quot;</code></td><td><code>"</code></td><td>Double quotation mark</td><td><code>&amp;ndash;</code> / <code>&amp;mdash;</code></td><td><code>–</code> / <code>—</code></td><td>En dash / Em dash</td></tr>
+            <tr><td><code>&amp;nbsp;</code></td><td>(space)</td><td>Non-breaking space</td><td><code>&amp;hellip;</code></td><td><code>…</code></td><td>Horizontal ellipsis</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pc-card">
+        <h4>Global vs. Element-Specific HTML Attributes</h4>
+        <ul>
+          <li><strong>Global Attributes (usable on any HTML element):</strong> <code>class</code>, <code>id</code>, <code>style</code>, <code>title</code>, <code>data-*</code> (custom data), <code>accesskey</code>, <code>contenteditable</code>. Example: <code>&lt;div class="container" id="card1" data-value="123"&gt;...&lt;/div&gt;</code></li>
+          <li><strong>Element-Specific Attributes:</strong> Valid on specific tags — e.g., <code>href</code>, <code>target</code> (<code>&lt;a&gt;</code>); <code>src</code>, <code>alt</code>, <code>width</code>, <code>height</code> (<code>&lt;img&gt;</code>); <code>charset</code> (<code>&lt;meta&gt;</code>); <code>required</code>, <code>placeholder</code>, <code>readonly</code>, <code>disabled</code> (<code>&lt;input&gt;</code>). Avoid deprecated attributes like <code>&lt;img align="left"&gt;</code> in favor of CSS.</li>
+        </ul>
+      </div>
+
       <h2 id="semantic"><span class="icon">🧱</span> Semantic HTML5 Elements</h2>
       <p>Semantic elements describe their meaning to both browsers and developers:</p>
 
@@ -129,9 +175,30 @@
   <span class="tag">&lt;/aside&gt;</span>
 <span class="tag">&lt;/main&gt;</span>
 
-<span class="tag">&lt;footer&gt;</span>
-  <span class="tag">&lt;p&gt;</span>&amp;copy; 2025 My Website<span class="tag">&lt;/p&gt;</span>
-<span class="tag">&lt;/footer&gt;</span></code></pre>
+  <span class="tag">&lt;footer&gt;</span>
+    <span class="tag">&lt;p&gt;</span>&amp;copy; 2025 My Website<span class="tag">&lt;/p&gt;</span>
+  <span class="tag">&lt;/footer&gt;</span></code></pre>
+      </div>
+
+      <h2 id="typography"><span class="icon">🔠</span> Fundamentals of Web & Print Typography (CBLM LO2)</h2>
+      <p>Typography shapes readability, hierarchy, and visual polish across digital screens and print materials:</p>
+      <div class="pc-card">
+        <h4>The 9 Essential Web Typography Guidelines (CBLM §4.2)</h4>
+        <ol>
+          <li><strong>Limit Typefaces:</strong> Use a maximum of <strong>2 typefaces</strong> across your entire site (often 1 typeface using weight/size hierarchy works best).</li>
+          <li><strong>Sans-Serif for Body Text:</strong> Use clean sans-serif fonts for digital body copy; reserve serif fonts for titles, pull quotes, or decorative accents.</li>
+          <li><strong>Stick to Standard Web-Safe Font Stacks:</strong> Ensure legible character distinction (e.g., <code>I</code> vs <code>l</code>, <code>r</code>+<code>n</code>) and provide fallback fonts in CSS.</li>
+          <li><strong>Use Appropriate Sizing in Pixels:</strong> Set sizes in <code>px</code> (or relative <code>rem</code>), keeping body text at least <strong>16px</strong> and stepping headings down systematically (H1 → H2 → H3).</li>
+          <li><strong>Avoid All Caps:</strong> Reserve uppercase only for branding/decorative labels; use <strong>bold</strong> for emphasis so scannability stays high.</li>
+          <li><strong>Use Accessible Colors:</strong> Meet WCAG contrast ratios of <strong>≥ 4.5:1</strong> for normal text and <strong>≥ 3:1</strong> for large bold text; don't rely on red/green alone (color blindness) or color non-link body text blue.</li>
+          <li><strong>Optimal Line Length:</strong> Stay between <strong>40–80 characters per line</strong> (ideal sweet spot: <strong>60–70 characters</strong>).</li>
+          <li><strong>Generous Line & Paragraph Spacing:</strong> Use a line height of <strong>1.5</strong> (50% leading) for body text (slightly higher for headings) and paragraph spacing starting around <strong>2.5</strong>.</li>
+          <li><strong>Avoid Distracting Text Animations:</strong> Eliminate flashing/marquee text (hurts readability and risks photosensitive seizures); keep entrance scroll animations static once revealed.</li>
+        </ol>
+      </div>
+      <div class="info-box example">
+        <div class="info-box-title">🖨️ 10 Print Typography Guidelines (CBLM §4.3)</div>
+        <p><strong>1. Font Selection</strong> (serif/sans-serif suited to print medium) • <strong>2. Readability</strong> (clear letterforms) • <strong>3. Distance-appropriate Sizing</strong> • <strong>4. Visual Hierarchy</strong> • <strong>5. Leading & Alignment</strong> • <strong>6. Cross-page Consistency</strong> • <strong>7. High Ink/Paper Contrast</strong> • <strong>8. Careful Kerning (letter spacing) & Tracking (word spacing)</strong> • <strong>9. Harmony with Imagery</strong> • <strong>10. Final Proofreading</strong>.</p>
       </div>
 
       <h2 id="element2"><span class="icon">📝</span> Element 2: Insert and Format Content</h2>
@@ -152,6 +219,10 @@
             <tr><td><code>&lt;pre&gt;</code></td><td>Preformatted text</td><td><code>&lt;pre&gt;Formatted text&lt;/pre&gt;</code></td></tr>
             <tr><td><code>&lt;mark&gt;</code></td><td>Highlighted text</td><td><code>&lt;mark&gt;Highlighted&lt;/mark&gt;</code></td></tr>
             <tr><td><code>&lt;sub&gt; / &lt;sup&gt;</code></td><td>Subscript / Superscript</td><td><code>H&lt;sub&gt;2&lt;/sub&gt;O</code></td></tr>
+            <tr><td><code>&lt;del&gt; / &lt;ins&gt;</code></td><td>Deleted / Inserted text</td><td><code>&lt;del&gt;৳500&lt;/del&gt; &lt;ins&gt;৳399&lt;/ins&gt;</code></td></tr>
+            <tr><td><code>&lt;abbr&gt; / &lt;cite&gt;</code></td><td>Abbreviation / Work citation</td><td><code>&lt;abbr title="World Wide Web Consortium"&gt;W3C&lt;/abbr&gt;</code></td></tr>
+            <tr><td><code>&lt;address&gt;</code></td><td>Author/owner contact info</td><td><code>&lt;address&gt;Dhaka, Bangladesh&lt;/address&gt;</code></td></tr>
+            <tr><td><code>&lt;progress&gt; / &lt;meter&gt;</code></td><td>Task progress / Scalar gauge</td><td><code>&lt;progress value="70" max="100"&gt;70%&lt;/progress&gt;</code></td></tr>
           </tbody>
         </table>
       </div>
@@ -242,7 +313,43 @@
 <span class="tag">&lt;/table&gt;</span></code></pre>
       </div>
 
-      <h2 id="media"><span class="icon">🎬</span> Multimedia Embedding</h2>
+      <h2 id="multicolumn"><span class="icon">📰</span> HTML Multicolumn Layout & Graphics (CBLM LO3)</h2>
+      <p>CSS Multi-column Layout creates newspaper/magazine text flow inside HTML containers without complex grids:</p>
+      <div class="code-block">
+        <div class="code-block-header"><span class="code-block-lang">CSS</span><button class="code-block-copy">📋 Copy</button></div>
+        <pre><code><span class="selector">.multicolumn</span> {
+  <span class="property">column-count</span>: <span class="value">3</span>;                  <span class="comment">/* Or column-width: 200px; */</span>
+  <span class="property">column-gap</span>: <span class="value">20px</span>;                 <span class="comment">/* Space between columns */</span>
+  <span class="property">column-rule</span>: <span class="value">1px solid #475569</span>;   <span class="comment">/* Divider line */</span>
+}
+<span class="selector">.multicolumn figure</span> { <span class="property">break-inside</span>: <span class="value">avoid</span>; } <span class="comment">/* Prevent splitting blocks across columns */</span>
+
+<span class="keyword">@media</span> <span class="value">screen</span> and (<span class="property">max-width</span>: <span class="value">768px</span>) { <span class="selector">.multicolumn</span> { <span class="property">column-count</span>: <span class="value">2</span>; } }
+<span class="keyword">@media</span> <span class="value">screen</span> and (<span class="property">max-width</span>: <span class="value">480px</span>) { <span class="selector">.multicolumn</span> { <span class="property">column-count</span>: <span class="value">1</span>; } }</code></pre>
+      </div>
+
+      <h2 id="graphics"><span class="icon">🎨</span> HTML Graphics: Icons, SVG & Canvas (CBLM LO3 §3.4)</h2>
+      <div class="code-block">
+        <div class="code-block-header"><span class="code-block-lang">HTML + JS</span><button class="code-block-copy">📋 Copy</button></div>
+        <pre><code><span class="comment">&lt;!-- 1. Icon Libraries (Font Awesome / Material Icons) --&gt;</span>
+<span class="tag">&lt;i</span> <span class="attr">class</span>=<span class="val">"fas fa-heart"</span> <span class="attr">style</span>=<span class="val">"color:#ef4444;font-size:24px;"</span><span class="tag">&gt;&lt;/i&gt;</span>
+
+<span class="comment">&lt;!-- 2. Inline SVG (Scalable Vector Graphics — crisp at any zoom) --&gt;</span>
+<span class="tag">&lt;svg</span> <span class="attr">xmlns</span>=<span class="val">"http://www.w3.org/2000/svg"</span> <span class="attr">width</span>=<span class="val">"100"</span> <span class="attr">height</span>=<span class="val">"100"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;circle</span> <span class="attr">cx</span>=<span class="val">"50"</span> <span class="attr">cy</span>=<span class="val">"50"</span> <span class="attr">r</span>=<span class="val">"40"</span> <span class="attr">fill</span>=<span class="val">"#38bdf8"</span> <span class="tag">/&gt;</span>
+<span class="tag">&lt;/svg&gt;</span>
+
+<span class="comment">&lt;!-- 3. HTML5 Canvas (JavaScript 2D drawing surface) --&gt;</span>
+<span class="tag">&lt;canvas</span> <span class="attr">id</span>=<span class="val">"myCanvas"</span> <span class="attr">width</span>=<span class="val">"300"</span> <span class="attr">height</span>=<span class="val">"120"</span><span class="tag">&gt;&lt;/canvas&gt;</span>
+<span class="tag">&lt;script&gt;</span>
+  const canvas = document.getElementById('myCanvas');
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#0ea5e9';
+  ctx.fillRect(20, 20, 100, 80);
+<span class="tag">&lt;/script&gt;</span></code></pre>
+      </div>
+
+      <h2 id="media"><span class="icon">🎬</span> Multimedia Embedding & Publishing (CBLM LO3 §3.5–3.6)</h2>
       <div class="code-block">
         <div class="code-block-header"><span class="code-block-lang">HTML</span><button class="code-block-copy">📋 Copy</button></div>
         <pre><code><span class="comment">&lt;!-- Image --&gt;</span>
@@ -272,6 +379,15 @@
   <span class="attr">title</span>=<span class="val">"Video title"</span>
   <span class="attr">allowfullscreen</span><span class="tag">&gt;</span>
 <span class="tag">&lt;/iframe&gt;</span></code></pre>
+      </div>
+
+      <div class="info-box" id="publishing">
+        <div class="info-box-title">📡 Media Attributes, Legacy Plug-ins & Publishing HTML Pages</div>
+        <ul>
+          <li><strong>HTML5 Media Attributes & JS APIs:</strong> Attributes include <code>controls</code>, <code>autoplay</code>, <code>loop</code>, <code>preload</code>, and <code>poster</code>; include multiple <code>&lt;source&gt;</code> fallbacks (MP4/WebM/Ogg for video; MP3/Ogg/WAV for audio) and control via JS <code>play()</code>, <code>pause()</code>, <code>currentTime</code>, and <code>volume</code>.</li>
+          <li><strong>Discontinued Plug-ins:</strong> Legacy browser plug-ins (<strong>Adobe Flash Player</strong>, <strong>Java Applets</strong>, <strong>Microsoft Silverlight</strong>) were deprecated for security/performance and replaced natively by HTML5 <code>&lt;video&gt;</code>, <code>&lt;audio&gt;</code>, CSS3, and JavaScript.</li>
+          <li><strong>Saving & Publishing (CBLM §3.6):</strong> Save as <code>index.html</code>, preview locally in a browser, compress full project directories (HTML/CSS/images) as a <strong>ZIP</strong> for offline sharing, or deploy live via <strong>GitHub Pages</strong>, <strong>Netlify</strong>, or <strong>FTP / hosting File Manager</strong>.</li>
+        </ul>
       </div>
 
       <h2 id="element3"><span class="icon">📋</span> Element 3: Create and Manage Forms</h2>
@@ -339,6 +455,16 @@
         </table>
       </div>
 
+      <div class="pc-card">
+        <h4>Form Submission & Essential Input Attributes (CBLM LO4)</h4>
+        <ul>
+          <li><strong><code>method="GET"</code> vs. <code>method="POST"</code>:</strong> <code>GET</code> appends form values to the URL (bookmarkable, non-sensitive queries); <code>POST</code> sends payload in the HTTP request body (secure logins, contact forms, file uploads).</li>
+          <li><strong>File Uploads (<code>enctype</code>):</strong> File upload forms <em>must</em> include <code>enctype="multipart/form-data"</code> alongside <code>method="POST"</code> and <code>&lt;input type="file"&gt;</code>.</li>
+          <li><strong>Dropdowns & Buttons:</strong> Use <code>&lt;select multiple&gt;</code> + <code>&lt;option selected&gt;</code> for pre-selected/multi-choice lists, and specify <code>type="submit"</code>, <code>type="reset"</code>, or <code>type="button"</code> explicitly on <code>&lt;button&gt;</code>.</li>
+          <li><strong>Input Attributes:</strong> <code>name</code>, <code>value</code>, <code>placeholder</code>, <code>required</code>, <code>disabled</code> (not submitted), <code>readonly</code> (submitted), <code>maxlength</code>, <code>min</code> / <code>max</code> / <code>step</code>, <code>pattern</code> (Regex validation), <code>autocomplete="off"</code>, <code>autofocus</code>, <code>multiple</code>, <code>checked</code>, plus <code>&lt;datalist&gt;</code> suggestions.</li>
+        </ul>
+      </div>
+
       <h2 id="element4"><span class="icon">♿</span> Element 4: Accessibility & Standards Compliance</h2>
 
       <h2 id="aria"><span class="icon">🏷️</span> ARIA Roles and Attributes</h2>
@@ -383,6 +509,67 @@
         <li><strong>W3C Validator:</strong> <a href="https://validator.w3.org" target="_blank">validator.w3.org</a> — Official HTML validation</li>
         <li><strong>Browser DevTools:</strong> Elements panel shows errors and warnings</li>
       </ul>
+
+      <h2 id="cblm-tasks"><span class="icon">📋</span> Practical Task Sheets & Job Sheet (From CBLM Module 2)</h2>
+      <p>Practice every learning outcome using the structured Task and Job Sheets from CBLM Module 2 (<code>CBLM-ICT-WD-02-L3-EN-V1</code>):</p>
+
+      <div class="accordion">
+        <div class="accordion-item open">
+          <div class="accordion-header"><span>Task Sheet 1: Build a Basic HTML Web Page</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objective:</strong> Create a structured HTML webpage with text, headings, paragraphs, images, hyperlinks, and basic linked CSS styling.</p>
+            <p><strong>Tools:</strong> Computer with internet connection, text editor/IDE (VS Code), modern web browser.</p>
+            <ol>
+              <li>Create a new <code>.html</code> file (e.g., <code>index.html</code>) inside your project folder.</li>
+              <li>Build the root structure: <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code> (with <code>&lt;title&gt;</code>), and <code>&lt;body&gt;</code>.</li>
+              <li>Inside <code>&lt;body&gt;</code>, add <code>&lt;h1&gt;</code>/<code>&lt;h2&gt;</code> headings, <code>&lt;p&gt;</code> paragraphs, an <code>&lt;img src="..." alt="..."&gt;</code> image, and <code>&lt;a href="..."&gt;</code> hyperlinks.</li>
+              <li>Create an external <code>.css</code> file and link it inside <code>&lt;head&gt;</code> using <code>&lt;link rel="stylesheet" href="styles.css"&gt;</code> to style fonts, colors, and backgrounds.</li>
+              <li>Open the HTML file in your browser, test all links/images, refine code, and re-verify.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Task Sheet 2: Create an HTML Form</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objective:</strong> Build a complete HTML form allowing user input, validation, styling, and submission handling.</p>
+            <ol>
+              <li>Set up a project folder with <code>index.html</code> and boilerplate <code>&lt;!DOCTYPE html&gt;</code> structure.</li>
+              <li>Add a <code>&lt;form action="#" method="post"&gt;</code> inside <code>&lt;body&gt;</code>.</li>
+              <li>Insert accessible <code>&lt;label for="..."&gt;</code> pairs for <code>&lt;input&gt;</code> fields (text, email, checkboxes, radio buttons), <code>&lt;textarea&gt;</code>, and <code>&lt;select&gt;/&lt;option&gt;</code>.</li>
+              <li>Configure <code>type</code>, <code>name</code>, matching <code>id</code>, <code>placeholder</code>, and <code>required</code> attributes, plus a <code>&lt;input type="submit"&gt;</code> button.</li>
+              <li>Test form submission behavior in the browser, add email/password validation rules, apply responsive CSS styling, and optionally deploy to a server.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Task Sheet 3: Create a Simple Semantic HTML Page</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objective:</strong> Construct a semantic multi-section HTML5 page with metadata, navigation, multimedia, and cross-browser verification.</p>
+            <ol>
+              <li>Create <code>index.html</code> with complete <code>&lt;head&gt;</code> metadata (charset, description, author, title).</li>
+              <li>Build <code>&lt;header&gt;</code> containing logo/heading and a <code>&lt;nav&gt;</code> navigation list (<code>&lt;ul&gt;&lt;li&gt;&lt;a&gt;</code>).</li>
+              <li>Populate <code>&lt;main&gt;</code> with semantic <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, hyperlinks, and <code>&lt;img&gt;</code>/<code>&lt;video&gt;</code>/<code>&lt;audio&gt;</code> multimedia, closed with a <code>&lt;footer&gt;</code>.</li>
+              <li>Apply CSS styling, preview across multiple web browsers, debug HTML errors, and optionally deploy online.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Job Sheet 4.1: Develop a Responsive Website</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objective:</strong> Design, code, optimize, test, and document a responsive website that adapts fluidly across mobile, tablet, and desktop screens.</p>
+            <p><strong>Equipment:</strong> Computer with IDE (VS Code), modern web browsers, browser device emulators / responsive testing tools.</p>
+            <ol>
+              <li>Gather requirements, identify target devices, plan layout hierarchy, and create wireframes/mockups.</li>
+              <li>Set up project directory structure and code using a <strong>mobile-first</strong> workflow.</li>
+              <li>Define <strong>CSS media query breakpoints</strong>, fluid grids, relative units (<code>%</code>, <code>em</code>, <code>rem</code>), and responsive images (<code>&lt;picture&gt;</code> / <code>srcset</code>) — optionally integrating Bootstrap or Foundation.</li>
+              <li>Audit accessibility, minify CSS/JS, compress images, test across browsers and emulators, deploy live, and document breakpoints and maintenance guidelines.</li>
+            </ol>
+          </div></div>
+        </div>
+      </div>
 
       <h2 id="evidence"><span class="icon">📊</span> Evidence Guide</h2>
       <div class="accordion">
@@ -966,6 +1153,94 @@
         <div class="qa-question"><span class="qa-qnum">Q12:</span> How do you ensure full keyboard accessibility (Tab, Enter, Space, Escape) across complex custom HTML interactive components?</div>
         <div class="qa-answer">
           <p>To ensure non-mouse users can navigate an interactive website:</p><ol><li><strong>Use Native Focusable Elements:</strong> Build buttons with <code>&lt;button&gt;</code> and links with <code>&lt;a href&gt;</code>. They automatically accept keyboard focus and trigger on <code>Enter</code> and <code>Space</code> keys.</li><li><strong>Never Remove Outline Without a Fallback:</strong> Never write <code>outline: none;</code> without supplying an obvious, high-contrast <code>:focus-visible</code> indicator ring.</li><li><strong>Manage Custom Focus with tabindex:</strong> For custom widgets, use <code>tabindex="0"</code> to place in sequential tab order, and <code>tabindex="-1"</code> for sub-elements focused programmatically via JavaScript.</li><li><strong>Implement Focus Trapping in Modals:</strong> When a modal dialog opens, listen for <code>keydown</code> events. If <code>Tab</code> is pressed on the last interactive child, loop focus back to the first child. When <code>Escape</code> is pressed, close the modal and return focus back to the triggering button.</li></ol>
+        </div>
+      </div>
+
+      <h2 id="self-checks"><span class="icon">✅</span> CBLM Self-Checks & Answer Keys (Module 2 Official Questionnaires)</h2>
+      <p>Review all four official Self-Check sheets and Answer Keys from <code>CBLM-ICT-WD-02-L3-EN-V1</code>:</p>
+
+      <div class="accordion">
+        <div class="accordion-item open">
+          <div class="accordion-header"><span>Self-Check 1: Demonstrate an Understanding of HTML (10 Q&As)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li><strong>What does HTML stand for?</strong><br><em>Answer:</em> Hypertext Markup Language.</li>
+              <li><strong>What is the purpose of HTML?</strong><br><em>Answer:</em> HTML is used to structure and present content on the web.</li>
+              <li><strong>What is the root element of an HTML document?</strong><br><em>Answer:</em> The root element is <code>&lt;html&gt;</code>.</li>
+              <li><strong>What section of an HTML document contains meta information?</strong><br><em>Answer:</em> The <code>&lt;head&gt;</code> section contains meta-information.</li>
+              <li><strong>How do you create a hyperlink in HTML?</strong><br><em>Answer:</em> Hyperlinks are created using the <code>&lt;a&gt;</code> tag with the <code>href</code> attribute.</li>
+              <li><strong>What is the purpose of the &lt;div&gt; tag?</strong><br><em>Answer:</em> Used as a container to group and style content.</li>
+              <li><strong>How do you add an image in HTML?</strong><br><em>Answer:</em> Images are inserted using the <code>&lt;img&gt;</code> tag with the <code>src</code> attribute.</li>
+              <li><strong>What is the purpose of the &lt;table&gt; tag in HTML?</strong><br><em>Answer:</em> Used to create tabular data.</li>
+              <li><strong>How do you create a numbered list in HTML?</strong><br><em>Answer:</em> Created using the <code>&lt;ol&gt;</code> tag with <code>&lt;li&gt;</code> tags for each list item.</li>
+              <li><strong>What does the &lt;form&gt; tag in HTML represent?</strong><br><em>Answer:</em> Used to create interactive forms for user input.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Self-Check 2: Fundamentals of Typography (10 Q&As)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li><strong>What is typography in web design?</strong><br><em>Answer:</em> The art and technique of arranging and presenting text on a website.</li>
+              <li><strong>Why is typography important in web design?</strong><br><em>Answer:</em> Enhances overall aesthetics, readability, and user experience.</li>
+              <li><strong>What are some considerations for font selection in web design?</strong><br><em>Answer:</em> Legibility, readability, target audience, website purpose, brand identity, and style.</li>
+              <li><strong>What does font styling involve in typography?</strong><br><em>Answer:</em> Adjusting font size, weight (boldness), style (italic, etc.), and spacing.</li>
+              <li><strong>What is the recommended line length for optimal readability in web typography?</strong><br><em>Answer:</em> Typically between 60–75 characters per line (Info Sheet §4.2 gives 40–80, sweet spot 60–70).</li>
+              <li><strong>What is the role of hierarchy in typography?</strong><br><em>Answer:</em> Uses contrasting font sizes, weights, and styles so readers instantly distinguish headings, subheadings, and body text. <em>(Note: Official CBLM Answer Key 2 accidentally duplicated Q5's answer on Q6 and Q7.)</em></li>
+              <li><strong>How does responsive typography adapt to different devices?</strong><br><em>Answer:</em> Uses relative CSS units (<code>rem</code>/<code>em</code>), fluid scaling, and media queries so font sizes remain legible on mobile, tablet, and desktop viewports.</li>
+              <li><strong>What is the significance of whitespace in typography?</strong><br><em>Answer:</em> Empty space around text creates visual separation, improves readability, and enhances layout aesthetics.</li>
+              <li><strong>What are some accessibility considerations in web typography?</strong><br><em>Answer:</em> Providing sufficient color contrast (WCAG ≥ 4.5:1), scalable font sizes, and alt text for images containing text.</li>
+              <li><strong>Why is consistency important in typography for web design?</strong><br><em>Answer:</em> Establishes cohesive visual identity, reinforces brand recognition, and delivers a seamless user experience.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Self-Check 3: Create an HTML Page (10 Q&As — Corrected Alignment)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p class="text-muted"><em>Note: In the published CBLM Module 2 PDF, Answer Key 3 entries #1–#7 are shifted down by 3 questions relative to Self-Check Sheet 3. Below are the accurate mapped answers for all 10 Self-Check 3 questions:</em></p>
+            <ol>
+              <li><strong>What is an HTML tag?</strong> — A markup keyword enclosed in angle brackets (e.g., <code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>) that defines how content is structured and rendered.</li>
+              <li><strong>What is the basic structure of an HTML document?</strong> — <code>&lt;!DOCTYPE html&gt;</code> followed by <code>&lt;html&gt;</code> containing <code>&lt;head&gt;</code> (metadata/title) and <code>&lt;body&gt;</code> (visible content).</li>
+              <li><strong>How do you create a hyperlink in HTML?</strong> — Use the <code>&lt;a href="url"&gt;link text&lt;/a&gt;</code> element.</li>
+              <li><strong>What is the purpose of the &lt;img&gt; tag?</strong> — <em>(Official PDF Key #1):</em> Used to display images in HTML (via <code>src</code> and <code>alt</code>).</li>
+              <li><strong>What is the purpose of the &lt;table&gt; tag?</strong> — <em>(Official PDF Key #2):</em> Used to create tables of structured data in HTML.</li>
+              <li><strong>How do you add comments in HTML?</strong> — <em>(Official PDF Key #3):</em> Added using <code>&lt;!-- comment --&gt;</code> syntax.</li>
+              <li><strong>What is the purpose of the &lt;form&gt; tag?</strong> — <em>(Official PDF Key #4):</em> Used to create interactive forms in HTML.</li>
+              <li><strong>How do you create a numbered list in HTML?</strong> — <em>(Official PDF Key #5):</em> By using the <code>&lt;ol&gt;</code> tag with nested <code>&lt;li&gt;</code> tags.</li>
+              <li><strong>How do you add styling to HTML elements?</strong> — <em>(Official PDF Key #6):</em> Using CSS (Cascading Style Sheets) inline, internally, or externally.</li>
+              <li><strong>What is the purpose of the &lt;div&gt; tag?</strong> — <em>(Official PDF Key #7):</em> A container element used to group and style other HTML elements.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Self-Check 4: Construct and Implement HTML Forms (20 Q&As)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li><strong>Purpose of <code>&lt;form&gt;</code>?</strong> Creates an HTML form that collects user input.</li>
+              <li><strong>Create a text input field?</strong> <code>&lt;input type="text"&gt;</code>.</li>
+              <li><strong>What does <code>&lt;label&gt;</code> do?</strong> Provides a label/description for an associated form control.</li>
+              <li><strong>Create a dropdown list?</strong> <code>&lt;select&gt;</code> with nested <code>&lt;option&gt;</code> elements.</li>
+              <li><strong>What does <code>required</code> do?</strong> Requires the input field to be filled before form submission.</li>
+              <li><strong>How to disable an input field?</strong> Add the <code>disabled</code> attribute.</li>
+              <li><strong>How to set a default value?</strong> Use the <code>value</code> attribute.</li>
+              <li><strong>Purpose of <code>&lt;textarea&gt;</code>?</strong> Creates a multi-line text input field.</li>
+              <li><strong>Create radio buttons?</strong> <code>&lt;input type="radio"&gt;</code>.</li>
+              <li><strong>Create checkboxes?</strong> <code>&lt;input type="checkbox"&gt;</code>.</li>
+              <li><strong>How to upload files?</strong> <code>&lt;input type="file"&gt;</code> (in a POST form with <code>enctype="multipart/form-data"</code>).</li>
+              <li><strong>Purpose of <code>&lt;button&gt;</code>?</strong> Creates a clickable button on a webpage.</li>
+              <li><strong>Specify numeric range limits?</strong> Use <code>min</code> and <code>max</code> attributes.</li>
+              <li><strong>Create a submit button?</strong> <code>&lt;input type="submit"&gt;</code> or <code>&lt;button type="submit"&gt;</code>.</li>
+              <li><strong>Purpose of <code>&lt;legend&gt;</code>?</strong> Provides a caption/title for grouped elements inside <code>&lt;fieldset&gt;</code>.</li>
+              <li><strong>Set default selected dropdown option?</strong> Add the <code>selected</code> attribute on <code>&lt;option&gt;</code>.</li>
+              <li><strong>Limit text character count?</strong> Use the <code>maxlength</code> attribute.</li>
+              <li><strong>Purpose of <code>pattern</code> attribute?</strong> Specifies a regular expression pattern input must match to validate.</li>
+              <li><strong>Create a time input field?</strong> <code>&lt;input type="time"&gt;</code>.</li>
+              <li><strong>Disable autocomplete on an input?</strong> Add <code>autocomplete="off"</code> on <code>&lt;input&gt;</code>.</li>
+            </ol>
+          </div></div>
         </div>
       </div>
 

@@ -27,19 +27,25 @@
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-title">On This Page</div>
     <nav class="sidebar-nav">
-      <a href="#overview">Overview</a>
-      <a href="#element1">1. Inspect Design Files</a>
+      <a href="#overview">Overview & CS Comparison</a>
+      <a href="#element1">1. Inspect Design Files & Tools</a>
+      <a href="#design-software">Graphic Software Comparison</a>
       <a href="#figma">Working with Figma</a>
       <a href="#xd">Working with Adobe XD</a>
       <a href="#photoshop">Working with Photoshop</a>
-      <a href="#element2">2. Export & Optimize Assets</a>
+      <a href="#shapes-manipulation">Shapes, Manipulation & UI</a>
+      <a href="#element2">2. Export, Layers & Slicing</a>
+      <a href="#layers-smart">Smart Objects & Layers</a>
+      <a href="#slicing">Image Slicing (Save for Web)</a>
       <a href="#image-formats">Image Formats Guide</a>
       <a href="#element3">3. Build Web Page from Design</a>
       <a href="#workflow">Design-to-Code Workflow</a>
       <a href="#element4">4. Consistency & Optimization</a>
       <a href="#checklist">Final Checklist</a>
+      <a href="#cblm-tasks">Practical Job & Spec Sheets</a>
       <a href="#evidence">Evidence Guide</a>
       <a href="#exam-prep">Exam Question Bank & MCQs</a>
+      <a href="#self-checks">CBLM Self-Checks & Keys</a>
     </nav>
   </aside>
 
@@ -48,22 +54,37 @@
 
       <div class="unit-header">
         <div class="unit-header-meta">
-          <span class="unit-badge badge-occupation">Occupation Unit</span>
-          <span class="unit-badge badge-hours">⏱ 40 Hours</span>
+          <span class="unit-badge badge-occupation">Occupation Unit 5</span>
+          <span class="unit-badge badge-hours">⏱ 40 Hours (CS V2 & CBLM)</span>
         </div>
         <h1>Unit 8: Perform Design to Web</h1>
         <p class="unit-header-desc">
-          <strong>Unit Code:</strong> OU-ICT-WD-05-L3-V2<br>
-          This unit covers converting visual design files (PSD, Figma, XD) into responsive, functional web pages using HTML, CSS, and JavaScript. It involves interpreting layout specifications, slicing assets, and building code structures that reflect the design accurately.
+          <strong>Current Unit Code:</strong> <code>OU-ICT-WD-05-L3-V2</code> | <strong>Standard:</strong> NSDA Level 3 Web Design (40 Hours)<br>
+          This comprehensive guide integrates the updated <strong>Competency Standard (CS-ICT-WD-L3-EN-V2)</strong> with the detailed Photoshop workflows, layer management, slicing techniques, Job/Specification Sheets, and Self-Checks from the NSDA <strong>CBLM Module 4 (Code: <code>CBLM-ICT-WD-04-L3-EN-V1</code> — Performing Design to HTML)</strong>.
         </p>
       </div>
 
-      <h2 id="overview"><span class="icon">📋</span> Overview</h2>
-      <p>Design-to-Web (also called "PSD to HTML" or "Design to Code") is the critical process of transforming visual mockups created in design tools into fully functional, responsive web pages. This requires careful attention to pixel-perfect accuracy, performance optimization, and cross-browser compatibility.</p>
+      <h2 id="overview"><span class="icon">📋</span> Overview & CS vs. CBLM Comparison</h2>
+      <p>Design-to-Web (traditionally called "PSD to HTML" or "Design to Code") is the critical process of transforming visual mockups created in UI/graphic design tools into semantic, responsive, accessible web pages using HTML, CSS, and JavaScript.</p>
+
+      <div class="info-box tip">
+        <div class="info-box-title">🔍 Competency Standard (CS V2) vs. CBLM Module 4 Analysis</div>
+        <p>Both CS V2 and CBLM V1 allocate <strong>40 nominal hours</strong> to this competency, while the tooling and scope evolved significantly in V2:</p>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Aspect</th><th>CBLM Module 4 (V1 — <code>OU-ICT-WD-04-L3-V1</code>)</th><th>Current CS V2 (<code>OU-ICT-WD-05-L3-V2</code>)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Title & Focus</strong></td><td><em>Perform Design to HTML</em> — Photoshop-centric shapes, image manipulation, layers, smart objects, slicing & HTML export</td><td><em>Perform Design to Web</em> — Multi-tool handoff (Figma, XD, Photoshop), design tokens, CSS Flexbox/Grid, Lighthouse optimization & accessibility</td></tr>
+              <tr><td><strong>Core Outcomes</strong></td><td>3 LOs: Create graphic design objects; Create an image slice; Use objects to HTML</td><td>4 Elements: Select/inspect design tools & tokens; Export & optimize assets; Build web page; Ensure consistency & optimization</td></tr>
+              <tr><td><strong>Guidebook Coverage</strong></td><td colspan="2">Covers <strong>all CS V2 Elements & Evidence requirements</strong> PLUS complete CBLM LO1–LO3 technical guides, Job Sheets 1–3 (with exact slice specs), and Self-Checks 1–3.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
 
       <div class="info-box tip">
         <div class="info-box-title">💡 The Design-to-Code Pipeline</div>
-        <p><strong>Designer creates mockup</strong> → <strong>Developer inspects design</strong> → <strong>Extract assets</strong> → <strong>Write HTML structure</strong> → <strong>Apply CSS styling</strong> → <strong>Add JavaScript interactivity</strong> → <strong>Test & optimize</strong> → <strong>Deliver</strong></p>
+        <p><strong>Designer creates mockup</strong> → <strong>Developer inspects design & tokens</strong> → <strong>Slice/Export & optimize assets</strong> → <strong>Write semantic HTML structure</strong> → <strong>Apply CSS styling & Flexbox/Grid</strong> → <strong>Add JS interactivity</strong> → <strong>Test cross-browser, WCAG & Lighthouse</strong> → <strong>Deliver</strong></p>
       </div>
 
       <h2 id="element1"><span class="icon">🔍</span> Element 1: Inspect Design Files</h2>
@@ -122,7 +143,7 @@
 
       <h2 id="photoshop"><span class="icon">🖌️</span> Working with Photoshop (PSD)</h2>
       <div class="pc-card">
-        <h4>Photoshop Workflow</h4>
+        <h4>Photoshop Workflow & Graphic Object Identification (CBLM)</h4>
         <ul>
           <li><strong>Layer Organization:</strong> Review layer names and groups for component structure</li>
           <li><strong>Slice Tool:</strong> Use the slice tool to cut images for web export</li>
@@ -131,13 +152,122 @@
           <li><strong>Extract Assets:</strong> Right-click layer → Quick Export as PNG/SVG</li>
           <li><strong>Color Picker:</strong> Use the eyedropper to capture exact color codes</li>
         </ul>
+        <p><strong>10-Step Graphic Object Inspection Checklist (CBLM LO2):</strong> (1) Understand context & site goals, (2) Analyze overall layout, (3) Identify typography, (4) Recognize imagery types, (5) Note logos & brand marks, (6) Spot decorative graphics/icons, (7) Evaluate composition (grids, alignment, balance, proximity), (8) Trace visual hierarchy, (9) Examine color usage, (10) List interactive states (hover, active, forms).</p>
       </div>
 
-      <h2 id="element2"><span class="icon">📦</span> Element 2: Export and Optimize Design Assets</h2>
+      <h2 id="design-software"><span class="icon">🧰</span> Graphic & Image Processing Software (CBLM LO1 & LO2)</h2>
+      <p>The CBLM covers 8 specialized visual and UI design tools, plus 10 selection criteria (purpose, required features, ease of use, OS compatibility, performance/speed, support/docs, cost, industry fit, reviews, and trial testing):</p>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>Software</th><th>Type / License</th><th>Key Features & Role in Web Design</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Adobe Photoshop</strong></td><td>Raster & UI (Commercial)</td><td>Industry standard: crop/resize, non-destructive layers & masks, marquee/lasso/magic wand selections, Spot Healing/Clone Stamp/Content-Aware Fill, Save for Web slicing.</td></tr>
+            <tr><td><strong>GIMP</strong></td><td>Raster (Free Open-Source)</td><td>Free alternative to Photoshop: crop/resize, layers & masks, foreground extraction, Healing/Clone tools (Resynthesizer plugin), filters, supports JPEG/PNG/GIF/TIFF/PSD.</td></tr>
+            <tr><td><strong>Adobe Lightroom</strong></td><td>Photo Editing (Commercial)</td><td>Photography workflow: metadata-based non-destructive edits, Develop module (exposure, highlights, white balance), presets, Graduated/Radial filters, Photoshop sync.</td></tr>
+            <tr><td><strong>Capture One</strong></td><td>RAW Processing (Commercial)</td><td>Pro photography by Phase One: RAW processing, Catalogs/Sessions, color grading curves, tethered shooting, healing masks.</td></tr>
+            <tr><td><strong>Affinity Photo</strong></td><td>Raster (Perpetual License)</td><td>Affordable Photoshop alternative by Serif: non-destructive adjustment/live filter layers, Inpainting brush, RAW editing, character/paragraph styles, PSD support.</td></tr>
+            <tr><td><strong>Adobe Illustrator</strong></td><td>Vector (Commercial)</td><td>Mathematical paths & anchor points for infinitely scalable logos, icons, typography outlines, Image Trace, and clean <code>SVG</code>/<code>PDF</code>/<code>EPS</code> export.</td></tr>
+            <tr><td><strong>Adobe InDesign</strong></td><td>Desktop Publishing (Commercial)</td><td>Multi-page layouts, master pages, advanced typography (leading/tracking), interactive PDF/eBook elements, print prepress & bleed profiles.</td></tr>
+            <tr><td><strong>Adobe XD</strong></td><td>UI/UX Prototyping (Commercial)</td><td>Artboard-based UI design, interactive prototypes, reusable component/style libraries, responsive constraints, developer handoff specs & CSS values.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="shapes-manipulation"><span class="icon">📐</span> Basic Shapes, Image Manipulation & Web UI Workflow (CBLM LO1)</h2>
+      <div class="pc-card">
+        <h4>Creating Basic Vector Geometric Shapes in Photoshop</h4>
+        <p>Select the Shape tool → set Options Bar mode to <strong>Shape</strong> → configure Fill & Stroke → drag on canvas (modify anytime with <strong>Path Selection Tool</strong>, or right-click → <em>Rasterize Layer</em> for pixel editing):</p>
+        <ul>
+          <li><strong>Circle:</strong> Ellipse Tool + hold <code>Shift</code> while dragging for equal width/height.</li>
+          <li><strong>Oval:</strong> Ellipse Tool — drag freely <em>without</em> holding <code>Shift</code>.</li>
+          <li><strong>Square / Rectangle:</strong> Rectangle Tool — hold <code>Shift</code> for a square; drag without <code>Shift</code> for a rectangle.</li>
+          <li><strong>Triangle & Polygons (Rhombus/Trapezoid/Pentagon/Hexagon/Octagon):</strong> Polygon Tool → enter <strong>Sides</strong> (<code>3</code> triangle, <code>4</code> rhombus/trapezoid, <code>5</code> pentagon, <code>6</code> hexagon, <code>8</code> octagon) + hold <code>Shift</code>.</li>
+          <li><strong>Pyramid (3D Perspective):</strong> Draw a 4-sided square with Polygon Tool → <code>Edit &gt; Transform &gt; Perspective</code> → drag bottom corners inward to converge at the apex (triangular, square, rectangular, pentagonal, or hexagonal pyramid types).</li>
+        </ul>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>Image Manipulation Technique</th><th>Menu / Tool / Shortcut</th><th>Procedure & Purpose</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Image Resize</strong></td><td><code>Image &gt; Image Size</code> (<code>Alt+Ctrl+I</code>)</td><td>Change pixel dimensions or percentages; check <strong>Resample</strong> to scale pixels smoothly.</td></tr>
+            <tr><td><strong>Color Correction</strong></td><td><code>Layer &gt; New Adjustment Layer</code></td><td>Apply non-destructive Levels, Curves, or Hue/Saturation adjustments to fix exposure and tone.</td></tr>
+            <tr><td><strong>Retouching</strong></td><td>Spot Healing / Healing Brush / Clone Stamp</td><td>Adjust brush size & hardness; <code>Alt+Click</code> (<code>Option+Click</code> Mac) to sample clean pixels, then paint over blemishes.</td></tr>
+            <tr><td><strong>Crop</strong></td><td>Crop Tool (<code>C</code>)</td><td>Drag bounding handles or specify exact aspect ratio/dimensions and press Enter to trim composition.</td></tr>
+            <tr><td><strong>Filter</strong></td><td><code>Filter</code> menu</td><td>Apply Gaussian Blur, Sharpen, Artistic, or Noise Reduction filters to create visual effects.</td></tr>
+            <tr><td><strong>Optimize for Web</strong></td><td><code>File &gt; Export &gt; Save for Web</code></td><td>Pick JPEG/PNG/GIF, tune quality & color depth, compare file sizes in real-time preview, and export.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="info-box example">
+        <div class="info-box-title">🧭 9-Step Web User Interface (UI) Design Workflow (CBLM LO1 §1.4)</div>
+        <ol>
+          <li><strong>Define project scope:</strong> Clarify site goals, target audience, and required features.</li>
+          <li><strong>Research & inspiration:</strong> Study UI galleries, industry conventions, and user expectations.</li>
+          <li><strong>Structure & layout (Wireframing):</strong> Plan sitemap and header/nav/content/sidebar/footer regions.</li>
+          <li><strong>Design visual elements:</strong> Choose brand colors, typography hierarchy, buttons, icons, and forms.</li>
+          <li><strong>Design for responsiveness:</strong> Plan adaptive layouts across desktop, tablet, and mobile breakpoints.</li>
+          <li><strong>Specify interactive states:</strong> Design hover, focus, active transitions, menus, and form validation feedback.</li>
+          <li><strong>Prototype & iterate:</strong> Build clickable flows in Figma/Adobe XD and gather user feedback.</li>
+          <li><strong>Collaborate with developers:</strong> Deliver specs, design tokens, style guides, and exported assets.</li>
+          <li><strong>Test & refine:</strong> Conduct usability testing and iterate using real user analytics.</li>
+        </ol>
+      </div>
+
+      <h2 id="element2"><span class="icon">📦</span> Element 2: Export, Layers & Image Slicing</h2>
+
+      <h2 id="layers-smart"><span class="icon">📑</span> Smart Objects vs. Normal Layers & Layer Management (CBLM LO2)</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>Feature</th><th>Normal (Raster) Layer</th><th>Smart Object Layer</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Data Storage</strong></td><td>Pixel-based raster grid inside the document</td><td>Embeds or links original raster/vector source data inside a protective container</td></tr>
+            <tr><td><strong>Scaling Quality</strong></td><td>Repeated downscaling and upscaling permanently blurs/degrades pixels</td><td><strong>Lossless resizing:</strong> Recalculates pixels cleanly from original source dimensions</td></tr>
+            <tr><td><strong>Filters & Effects</strong></td><td>Filters bake permanently into pixels unless undone immediately</td><td>Applied as non-destructive <strong>Smart Filters</strong> — editable or toggleable anytime</td></tr>
+            <tr><td><strong>Linked Reuse</strong></td><td>Duplicate copies remain independent</td><td>Double-click to edit source contents; saving updates all linked instances across the PSD</td></tr>
+            <tr><td><strong>File Size & Vector Integration</strong></td><td>Smaller PSD file size</td><td>Larger PSD file size, but seamlessly preserves Adobe Illustrator vector paths</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pc-card">
+        <h4>10 Essential Photoshop Layer Operations (CBLM §2.4)</h4>
+        <ol>
+          <li><strong>Create & Duplicate Layers:</strong> New Layer (<code>Shift+Ctrl+N</code> / <code>Shift+Cmd+N</code> Mac); Duplicate Layer (<code>Ctrl+J</code> / <code>Cmd+J</code>).</li>
+          <li><strong>Layer Ordering:</strong> Drag layers vertically in the Layers panel to change front-to-back stacking order.</li>
+          <li><strong>Layer Visibility:</strong> Click the eye icon to toggle layer visibility on/off cleanly during exports.</li>
+          <li><strong>Layer Opacity:</strong> Adjust Opacity slider (0–100%) to control transparency.</li>
+          <li><strong>Blending Modes:</strong> Choose Multiply, Screen, Overlay, etc. from the Layers panel dropdown.</li>
+          <li><strong>Layer Masks:</strong> Add a mask and paint black (hide) / white (reveal) for non-destructive cutouts.</li>
+          <li><strong>Adjustment Layers:</strong> Add Levels, Curves, or Hue/Saturation affecting layers beneath without altering pixels.</li>
+          <li><strong>Grouping Layers:</strong> Select related layers and press <code>Ctrl+G</code> (<code>Cmd+G</code> Mac) to organize folders (e.g., Header, Hero, Footer).</li>
+          <li><strong>Layer Styles:</strong> Double-click a layer → Blending Options for Drop Shadow, Stroke, Gradient Overlay.</li>
+          <li><strong>Convert to Smart Object:</strong> Right-click layer → <em>Convert to Smart Object</em> before scaling icons/logos.</li>
+        </ol>
+      </div>
+
+      <h2 id="slicing"><span class="icon">✂️</span> Image Slicing & Exporting Objects for Web (CBLM LO2 & LO3)</h2>
+      <div class="pc-card">
+        <h4>Photoshop Slice Tool & Save for Web Workflow</h4>
+        <ol>
+          <li><strong>Activate Slice Tool:</strong> Click & hold the Crop Tool (<code>C</code>) in the toolbar and choose <strong>Slice Tool</strong>.</li>
+          <li><strong>Create Slices:</strong>
+            <ul>
+              <li><em>Auto Slice:</em> Choose Auto Slice in the top Options Bar to divide evenly along guides.</li>
+              <li><em>Manual Slice:</em> Drag directly over heroes, logos, photos, or buttons (hold <code>Shift</code> for square slices).</li>
+            </ul>
+          </li>
+          <li><strong>Configure Slice Options:</strong> Double-click a slice (or open Slice Options) to assign slice <strong>Name</strong>, target <strong>URL</strong>, and <strong>Alt Text</strong> for accessibility.</li>
+          <li><strong>Export Slices via Save for Web:</strong> Open <code>File &gt; Export &gt; Save for Web (Legacy)</code> (<code>Alt+Shift+Ctrl+S</code> / <code>Option+Shift+Cmd+S</code> Mac). Choose format (<code>JPEG</code> for photos, <code>PNG</code> for transparency, <code>GIF</code> for simple graphics), tune quality/dithering, preview file size, and click <strong>Save</strong>.</li>
+          <li><strong>Optional HTML + Images Export:</strong> In Save as type, pick <em>HTML and Images</em> to auto-generate an HTML layout table, or <em>Images Only</em> for clean responsive integration into semantic HTML/CSS.</li>
+          <li><strong>Exporting Single Objects Directly (CBLM §3.1):</strong> Select element (Marquee/Lasso/Magic Wand + optional <em>Select and Mask</em>) → Copy (<code>Ctrl+C</code>) → Paste into a new transparent canvas (<code>Ctrl+V</code>) → Resize (<code>Ctrl+T</code>) → <code>File &gt; Export &gt; Export As</code> (PNG/JPEG/SVG).</li>
+        </ol>
+      </div>
 
       <div class="pc-card">
         <div class="pc-card-id">PC 2.1 – 2.5</div>
-        <h4>Asset Export Process</h4>
+        <h4>Modern Asset Export Process (Figma, XD & PSD)</h4>
         <ol>
           <li><strong>Create folder structure</strong> — <code>images/</code>, <code>icons/</code>, <code>fonts/</code> following best practices</li>
           <li><strong>Identify all exportable assets</strong> — Images, icons, illustrations, logos</li>
@@ -199,7 +329,12 @@
 
       <h2 id="element3"><span class="icon">🔨</span> Element 3: Build Web Page Based on Design</h2>
 
-      <h2 id="workflow"><span class="icon">🔄</span> Design-to-Code Workflow</h2>
+      <h2 id="workflow"><span class="icon">🔄</span> Design-to-Code Workflow & Asset Integration (CBLM LO3)</h2>
+
+      <div class="info-box">
+        <div class="info-box-title">🔗 Integrating Sliced Graphic Assets into Webpages (CBLM §3.2)</div>
+        <p><strong>1. Prepare Assets:</strong> Verify optimized sizes & formats (JPEG/PNG/SVG/WebP) → <strong>2. Organize Hierarchy:</strong> Place inside <code>assets/images/</code> → <strong>3. HTML Markup:</strong> Embed via <code>&lt;img src="..." alt="..."&gt;</code> using <em>relative paths</em> → <strong>4. CSS Styling:</strong> Position with Flexbox/Grid, background images, or sprites → <strong>5. Upload Server Files:</strong> Keep identical folder structure on hosting → <strong>6. Test & Refine:</strong> Verify zero broken links across viewports.</p>
+      </div>
 
       <div class="pc-card">
         <h4>Step-by-Step Conversion Process</h4>
@@ -303,6 +438,74 @@
         <p>✅ Cross-browser compatibility verified (Chrome, Firefox, Safari, Edge)</p>
         <p>✅ Alt text provided for all images</p>
         <p>✅ Page loads in under 3 seconds</p>
+      </div>
+
+      <h2 id="cblm-tasks"><span class="icon">📋</span> Practical Job Sheets & Specification Sheets (From CBLM Module 4)</h2>
+      <p>Complete step-by-step lab exercises and hardware/software specifications from NSDA CBLM Module 4:</p>
+
+      <div class="accordion">
+        <div class="accordion-item open">
+          <div class="accordion-header"><span>Job & Specification Sheet 1: Enhance Visual Elements for Web Interface (Basic Shapes & Landify UI)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Job Name:</strong> Enhance Visual Elements for Web Interface</p>
+            <h4>Necessary Tools & Equipment (Specification Sheet 1):</h4>
+            <ul>
+              <li>Computer — Minimum Core i3 with 4 GB RAM (1 Set)</li>
+              <li>Web Browser (e.g., Google Chrome) — Latest Version (01 No.)</li>
+              <li>High-Speed Internet Connection (01 Set)</li>
+              <li>Image Processing Software (e.g., Adobe Photoshop, GIMP) — Latest Version (1 No.)</li>
+            </ul>
+            <h4>Working Procedure:</h4>
+            <ol>
+              <li>Open the chosen image processing software (Photoshop or GIMP).</li>
+              <li>Explore shape tools (Rectangle, Ellipse/Circle, Polygon).</li>
+              <li>Create basic geometric shapes (squares, circles, triangles) and experiment with fills, strokes, sizes, and positions.</li>
+              <li>Identify UI components on the sample <em>Landify</em> hero layout (Top navbar with Subscribe button, "Academy of Your Business" heading, Get Started & View Demo CTAs, circular portrait backdrop, floating stat badges <code>6k Clients</code> / <code>40% Market</code>) and recreate them neatly in organized layers.</li>
+              <li>Save the source design file cleanly.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Job & Specification Sheet 2: Perform Image Manipulation & Create Image Slices</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Tools & Equipment:</strong> Computer (Core i3, 4 GB RAM), Chrome Browser, Internet connection, Image processing software (Photoshop/GIMP), and UI Design software (Adobe XD, Figma, Sketch).</p>
+            <h4>Working Procedure:</h4>
+            <ol>
+              <li>Open the sample UI design image (from Job Sheet 1) in Photoshop/GIMP.</li>
+              <li>Perform manipulation adjustments (crop, resize, brightness/contrast) and use Marquee/Lasso selection tools to isolate regions for slicing.</li>
+              <li>Use <strong>Layer via Cut</strong> to place each sliced component onto its own descriptive layer.</li>
+              <li>Export slices using exact CBLM specification settings below, keeping the original master PSD intact.</li>
+            </ol>
+            <h4>Mandatory Layer Names & Export Specifications:</h4>
+            <div class="table-wrapper">
+              <table>
+                <thead><tr><th>Layer Name</th><th>Target Region</th><th>Format & Options</th><th>Exact Dimensions</th></tr></thead>
+                <tbody>
+                  <tr><td><code>Banner_Slice</code></td><td>Banner Section</td><td>JPEG, Quality <strong>80</strong></td><td><code>1920 × 600 px</code></td></tr>
+                  <tr><td><code>Logo_Slice</code></td><td>Brand Logo</td><td>PNG, Transparent Background</td><td><code>300 × 150 px</code></td></tr>
+                  <tr><td><code>Person_Slice</code></td><td>Hero Portrait</td><td>JPEG, Quality <strong>90</strong></td><td><code>800 × 800 px</code></td></tr>
+                  <tr><td><code>CTA_Button_Slice</code></td><td>Call-to-Action Button</td><td>PNG, Transparent Background</td><td><code>200 × 50 px</code></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Job & Specification Sheet 3: Use Objects to HTML to Build a Complete Website</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Job Name:</strong> Use Objects to HTML to build a website (full multi-section <em>Landify</em> landing page: Hero, 6-Card Services Grid, 4-Step Process, FAQ Accordion, Story CTA, and Footer with Newsletter Form).</p>
+            <p><strong>Additional Software (Spec Sheet 3):</strong> HTML/CSS Code Editor (e.g., VS Code, latest version).</p>
+            <h4>Working Procedure & Specifications:</h4>
+            <ol>
+              <li>Gather all visual elements and exported slices from Job Sheets 1 & 2 into an organized <code>images/</code> folder.</li>
+              <li><strong>HTML File (<code>index.html</code>):</strong> Build semantic boilerplate (<code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;title&gt;</code>, <code>&lt;meta&gt;</code>, <code>&lt;body&gt;</code>).</li>
+              <li><strong>Direct Object Conversion:</strong> Map headings/copy to <code>&lt;h1&gt;</code>–<code>&lt;h6&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;span&gt;</code>; embed sliced graphics using <code>&lt;img src="..." alt="..."&gt;</code>; convert navigation, CTAs, and newsletter inputs into semantic <code>&lt;a&gt;</code>, <code>&lt;button&gt;</code>, and <code>&lt;input&gt;</code> elements.</li>
+              <li><strong>CSS Styling (<code>styles.css</code>):</strong> Apply matching colors, typography, Flexbox/Grid layouts, spacing, and responsive breakpoints, then verify cross-browser rendering.</li>
+            </ol>
+          </div></div>
+        </div>
       </div>
 
       <h2 id="evidence"><span class="icon">📊</span> Evidence Guide</h2>
@@ -903,6 +1106,65 @@ body {
         <div class="qa-question"><span class="qa-qnum">Q12:</span> What end-to-end Quality Assurance (QA) checklist should a developer complete before delivering a coded website converted from a design mockup?</div>
         <div class="qa-answer">
           <p><strong>Comprehensive Design-to-Code QA Checklist:</strong></p><ol><li><strong>Visual Fidelity:</strong> Compare side-by-side with Figma mockup across typography, color palettes, button active/hover states, drop shadows, and border radii.</li><li><strong>Responsive Verification:</strong> Test smoothly at 360px (mobile), 768px (tablet portrait), 1024px (tablet landscape/laptop), 1440px (desktop), and 1920px (large monitor). Ensure zero horizontal overflow scrolling.</li><li><strong>Cross-Browser Testing:</strong> Validate rendering and functional behavior across Chromium (Chrome/Edge), Gecko (Firefox), and WebKit (Safari on macOS and iOS).</li><li><strong>Accessibility Audit (WCAG 2.1 AA):</strong> Run automated checks for contrast ratios (&ge; 4.5:1), keyboard Tab navigability, focus rings, and proper ARIA tags.</li><li><strong>Performance Audit (Google Lighthouse):</strong> Achieve 90+ score across Performance, Accessibility, Best Practices, and SEO. Verify all images are WebP/SVG with explicit width/height dimensions.</li></ol>
+        </div>
+      </div>
+
+      <h2 id="self-checks"><span class="icon">✅</span> CBLM Self-Checks & Answer Keys (Official Module 4 Questionnaires)</h2>
+      <p>Review all three official Self-Check sheets and Answer Keys from CBLM Module 4 (<code>CBLM-ICT-WD-04-L3-EN-V1</code>):</p>
+
+      <div class="accordion">
+        <div class="accordion-item open">
+          <div class="accordion-header"><span>Self-Check 1: Create Graphic Design Objects (10 Short Questions & Answers)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li><strong>Name a popular image processing software.</strong><br><em>Answer:</em> Adobe Photoshop.</li>
+              <li><strong>What is the purpose of image processing software?</strong><br><em>Answer:</em> To edit, enhance, and manipulate digital images.</li>
+              <li><strong>How can you create a rectangle shape in image processing software?</strong><br><em>Answer:</em> Using the Rectangle Tool.</li>
+              <li><strong>What is the process of adjusting image brightness and contrast called?</strong><br><em>Answer:</em> Image enhancement.</li>
+              <li><strong>Which file format supports transparent backgrounds in images?</strong><br><em>Answer:</em> PNG (Portable Network Graphics).</li>
+              <li><strong>What is the primary goal of web UI design?</strong><br><em>Answer:</em> To create visually appealing and user-friendly interfaces for websites.</li>
+              <li><strong>How can you ensure a consistent color scheme in web UI design?</strong><br><em>Answer:</em> By using a predefined color palette or following branding guidelines.</li>
+              <li><strong>What is the purpose of wireframing in web UI design?</strong><br><em>Answer:</em> To create a basic layout and structure of a web page or interface.</li>
+              <li><strong>How can you optimize images for the web?</strong><br><em>Answer:</em> By reducing file sizes, choosing appropriate formats, and resizing images.</li>
+              <li><strong>What is the process of combining multiple images into one called?</strong><br><em>Answer:</em> Image compositing.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Self-Check 2: Create an Image Slice (10 MCQs & Official Answer Key)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li>Which of the following is a graphic design object? (a) Pixel (b) Layer (c) Filter (d) Brush — <strong>Answer: b) Layer</strong></li>
+              <li>What is the purpose of image processing software? (a) Editing text (b) Creating 3D models (c) Manipulating and enhancing images (d) Designing web layouts — <strong>Answer: c) Manipulating and enhancing images</strong></li>
+              <li>Smart objects in image processing software: (a) Are non-editable and raster-based (b) Allow for non-destructive editing and scaling without loss of quality (c) Text only (d) Direct web export — <strong>Answer: b) Allow for non-destructive editing and scaling without loss of quality</strong></li>
+              <li>Which option best describes a normal layer? (a) Allows for non-destructive editing (b) Vector graphics only (c) Cannot be rearranged within the layer stack (d) 3D modeling features — <strong>Official CBLM Answer Key: c)</strong> <em>(Note: Normal raster layers can in fact be reordered in Photoshop; remember the official key verbatim while knowing normal layers are rasterized rather than non-destructive Smart Objects.)</em></li>
+              <li>What is the purpose of working with layers in image processing software? (a) To organize and manage different elements of an image (b) Filters (c) Resolution (d) Web loading — <strong>Answer: a) To organize and manage different elements of an image</strong></li>
+              <li>Which of the following is a common technique for slicing objects for web optimization? (a) Cropping (b) Resizing (c) Cloning (d) Dividing an image into smaller parts — <strong>Answer: d) Dividing an image into smaller parts</strong></li>
+              <li>When slicing objects for web optimization, what is the purpose of creating separate slices? (a) To reduce image file size (b) Apply filters (c) Merge layers (d) Convert to vector — <strong>Answer: a) To reduce image file size</strong></li>
+              <li>Which file format is commonly used for exporting sliced images for the web? (a) JPEG (b) TIFF (c) GIF (d) SVG — <strong>Answer: a) JPEG</strong></li>
+              <li>Which of the following is a consideration when selecting image processing software? (a) Price and availability (b) OS compatibility (c) Supported file formats (d) All of the above — <strong>Answer: d) All of the above</strong></li>
+              <li>What is the main advantage of using smart objects over normal layers? (a) They allow for non-destructive editing (b) Smaller file size (c) 3D modeling (d) Advanced text editing — <strong>Answer: a) They allow for non-destructive editing</strong></li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Self-Check 3: Use Objects to HTML (10 MCQs & Official Answer Key)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li>When exporting objects for the web, which file format is commonly used for images that contain complex graphics and gradients? (a) JPEG (b) PNG (c) GIF (d) SVG — <strong>Answer: b) PNG</strong></li>
+              <li>Which file format is suitable for images that require transparency, such as logos or icons? (a) JPEG (b) PNG (c) GIF (d) SVG — <strong>Answer: b) PNG</strong></li>
+              <li>Which file format supports animation and is commonly used for displaying short, looping animations on the web? (a) JPEG (b) PNG (c) GIF (d) SVG — <strong>Answer: c) GIF</strong></li>
+              <li>When integrating graphic assets into webpages, which HTML element is commonly used to display an image? (a) &lt;image&gt; (b) &lt;picture&gt; (c) &lt;img&gt; (d) &lt;asset&gt; — <strong>Answer: c) &lt;img&gt;</strong></li>
+              <li>Which attribute is used in the &lt;img&gt; tag to specify the source (URL or file path) of the image? (a) src (b) alt (c) href (d) url — <strong>Answer: a) src</strong></li>
+              <li>Which attribute is used in the &lt;img&gt; tag to provide alternative text for the image, useful for accessibility and SEO purposes? (a) src (b) alt (c) href (d) url — <strong>Answer: b) alt</strong></li>
+              <li>When integrating graphic assets into webpages, which CSS property is commonly used to control the size of an image? (a) width (b) height (c) size (d) scale — <strong>Answer: a) width</strong></li>
+              <li>Which CSS property is used to position an image within its containing element? (a) align (b) position (c) float (d) display — <strong>Answer: c) float</strong></li>
+              <li>Which CSS property can be used to apply a background image to an element? (a) background-image (b) image-source (c) background-url (d) image-background — <strong>Answer: a) background-image</strong></li>
+              <li>When integrating graphic assets into webpages, which file format is commonly used for scalable vector graphics? (a) JPEG (b) PNG (c) GIF (d) SVG — <strong>Answer: d) SVG</strong></li>
+            </ol>
+          </div></div>
         </div>
       </div>
 

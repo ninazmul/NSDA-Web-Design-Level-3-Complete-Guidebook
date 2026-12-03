@@ -27,25 +27,30 @@
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-title">On This Page</div>
     <nav class="sidebar-nav">
-      <a href="#overview">Overview</a>
+      <a href="#overview">Overview & CS Comparison</a>
       <a href="#element1">1. JavaScript Fundamentals</a>
       <a href="#variables">Variables & Data Types</a>
       <a href="#operators">Operators</a>
       <a href="#strings">String Methods</a>
-      <a href="#arrays">Arrays</a>
+      <a href="#arrays">Arrays & Data Structures</a>
+      <a href="#platforms-libraries">JS Platforms & Errors</a>
       <a href="#element2">2. Control Structures</a>
       <a href="#conditionals">Conditionals</a>
       <a href="#loops">Loops</a>
       <a href="#element3">3. Functions</a>
       <a href="#function-types">Function Types</a>
       <a href="#scope">Scope & Hoisting</a>
-      <a href="#element4">4. DOM & Events</a>
-      <a href="#dom-select">DOM Selection</a>
+      <a href="#element4">4. BOM, DOM & Events</a>
+      <a href="#dom-select">BOM vs DOM & Selectors</a>
       <a href="#dom-manipulate">DOM Manipulation</a>
       <a href="#events">Event Handling</a>
+      <a href="#debugging">DevTools Debugging</a>
+      <a href="#jquery-ref">jQuery Reference (CBLM LO4)</a>
       <a href="#examples">Practical Examples</a>
+      <a href="#cblm-tasks">CBLM Job Sheets</a>
       <a href="#evidence">Evidence Guide</a>
       <a href="#exam-prep">Exam Question Bank & MCQs</a>
+      <a href="#self-checks">CBLM Self-Checks & Keys</a>
     </nav>
   </aside>
 
@@ -54,18 +59,31 @@
 
       <div class="unit-header">
         <div class="unit-header-meta">
-          <span class="unit-badge badge-occupation">Occupation Unit</span>
-          <span class="unit-badge badge-hours">⏱ 40 Hours</span>
+          <span class="unit-badge badge-occupation">Occupation Unit 6</span>
+          <span class="unit-badge badge-hours">⏱ 40 Hours (Updated CS V2)</span>
         </div>
         <h1>Unit 9: Work with Core JavaScript</h1>
         <p class="unit-header-desc">
-          <strong>Unit Code:</strong> OU-ICT-WD-06-L3-V2<br>
-          This unit covers JavaScript programming fundamentals for web interactivity, including variables, data types, operators, control structures, functions, DOM manipulation, and event handling.
+          <strong>Current Unit Code:</strong> <code>OU-ICT-WD-06-L3-V2</code> | <strong>Standard:</strong> NSDA Level 3 Web Design (40 Hours)<br>
+          This module integrates the updated <strong>Competency Standard (CS-ICT-WD-L3-EN-V2)</strong> with the foundational JavaScript Core, BOM &amp; DOM, Debugging, Job Sheets, Self-Checks, and legacy jQuery materials from NSDA <strong>CBLM Module 5 (Code: <code>CBLM-ICT-WD-05-L3-EN-V1</code>)</strong>.
         </p>
       </div>
 
-      <h2 id="overview"><span class="icon">📋</span> Overview</h2>
-      <p>JavaScript is the programming language of the web. It adds interactivity, dynamic content, and behavior to your HTML pages. Every modern website uses JavaScript — from simple form validation to complex single-page applications.</p>
+      <h2 id="overview"><span class="icon">📋</span> Overview & CS V2 vs. CBLM Module 5 Analysis</h2>
+      <p>JavaScript adds dynamic behavior, interactivity, form validation, and data handling to web applications. In CS V2, the curriculum shifted focus from jQuery dependency to <strong>modern Core JavaScript (ES6+, native DOM &amp; Event APIs)</strong> while maintaining 40 nominal hours.</p>
+
+      <div class="info-box tip">
+        <div class="info-box-title">🔍 CS V2 vs. CBLM Module 5 Evolution</div>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Aspect</th><th>CBLM Module 5 (V1 — <code>OU-ICT-WD-05-L3-V1</code>, 40h)</th><th>Current CS V2 (<code>OU-ICT-WD-06-L3-V2</code>, 40h)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Title & Focus</strong></td><td><em>Work with basic JavaScript &amp; jQuery</em> — covers JS Core, Platforms/Libraries, BOM &amp; DOM, DevTools Debugging, and jQuery (LO4).</td><td><em>Work with Core JavaScript</em> — removes jQuery requirement; deepens native ES6+ types (<code>bigint</code>, <code>symbol</code>), 10 Data Structures (<code>Map</code>, <code>Set</code>, Stacks, Queues), Scope/Hoisting, and Vanilla DOM (<code>querySelector</code>).</td></tr>
+              <tr><td><strong>Guidebook Coverage</strong></td><td colspan="2">Covers <strong>100% of CS V2 Core JS requirements</strong> PLUS CBLM Module 5's BOM, <code>try...catch</code>, Debugging, JS Platforms, a concise jQuery Reference, Job Sheets 1–4, and Self-Checks 1–4.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
 
       <div class="info-box tip">
         <div class="info-box-title">💡 Where JavaScript Runs</div>
@@ -111,10 +129,14 @@
 };
 <span class="keyword">let</span> nothing = <span class="keyword">null</span>;                  <span class="comment">// Null (intentionally empty)</span>
 <span class="keyword">let</span> notDefined;                       <span class="comment">// Undefined (not assigned)</span>
+<span class="keyword">const</span> bigNum = <span class="number">9007199254740991n</span>;     <span class="comment">// BigInt (integers &gt; 2^53 - 1)</span>
+<span class="keyword">const</span> uniqueKey = <span class="func">Symbol</span>(<span class="string">"id"</span>);       <span class="comment">// Symbol (unique immutable identifier)</span>
 
 <span class="comment">// Checking types</span>
 console.log(<span class="keyword">typeof</span> name);     <span class="comment">// "string"</span>
 console.log(<span class="keyword">typeof</span> age);      <span class="comment">// "number"</span>
+console.log(<span class="keyword">typeof</span> bigNum);   <span class="comment">// "bigint"</span>
+console.log(<span class="keyword">typeof</span> uniqueKey);<span class="comment">// "symbol"</span>
 console.log(<span class="keyword">typeof</span> isStudent); <span class="comment">// "boolean"</span>
 console.log(<span class="keyword">typeof</span> skills);   <span class="comment">// "object" (arrays are objects)</span></code></pre>
       </div>
@@ -144,6 +166,8 @@ console.log(<span class="keyword">typeof</span> skills);   <span class="comment"
             <tr><td><strong>Comparison</strong></td><td><code>== === != !== &gt; &lt;</code></td><td><code>5 === "5"</code></td><td><code>false</code> (strict)</td></tr>
             <tr><td><strong>Logical</strong></td><td><code>&amp;&amp; || !</code></td><td><code>true &amp;&amp; false</code></td><td><code>false</code></td></tr>
             <tr><td><strong>Ternary</strong></td><td><code>? :</code></td><td><code>age >= 18 ? "Adult" : "Minor"</code></td><td>Conditional value</td></tr>
+            <tr><td><strong>Bitwise</strong></td><td><code>&amp; | ^ ~ &lt;&lt; &gt;&gt;</code></td><td><code>5 &amp; 1</code></td><td><code>1</code> (binary bit operation)</td></tr>
+            <tr><td><strong>String</strong></td><td><code>+ +=</code></td><td><code>"Web " + "L3"</code></td><td><code>"Web L3"</code> (concatenation)</td></tr>
             <tr><td><strong>Increment</strong></td><td><code>++ --</code></td><td><code>count++</code></td><td>Increases by 1</td></tr>
           </tbody>
         </table>
@@ -211,6 +235,39 @@ fruits.forEach(<span class="keyword">function</span>(fruit) {
 
 <span class="comment">// Find — get first match</span>
 <span class="keyword">const</span> found = fruits.find(f => f.startsWith(<span class="string">"B"</span>));</code></pre>
+      </div>
+
+      <h3 id="data-structures">All 10 CS V2 Data Structures & Error Handling (<code>try...catch</code>)</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>Data Structure</th><th>JS Implementation / Role</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Arrays</strong></td><td>Ordered, 0-indexed list</td><td><code>const list = ["HTML", "CSS"];</code></td></tr>
+            <tr><td><strong>Objects</strong></td><td>Key-value records &amp; methods</td><td><code>const user = { name: "Ali", role: "Dev" };</code></td></tr>
+            <tr><td><strong>Maps</strong></td><td>Ordered collection supporting any key type</td><td><code>const m = new Map([["id", 101]]);</code></td></tr>
+            <tr><td><strong>Sets</strong></td><td>Collection of strictly <em>unique</em> values</td><td><code>const tags = new Set(["js", "css", "js"]);</code></td></tr>
+            <tr><td><strong>Stacks / Queues</strong></td><td>LIFO (<code>push/pop</code>) &amp; FIFO (<code>push/shift</code>)</td><td>Undo history (Stack), task queues (Queue)</td></tr>
+            <tr><td><strong>Linked Lists &amp; Hash Tables</strong></td><td>Pointer-linked nodes / O(1) key-lookup buckets</td><td>Custom <code>Node(val, next)</code>, JS Objects/Maps</td></tr>
+            <tr><td><strong>Trees &amp; Graphs</strong></td><td>Hierarchical nodes (DOM Tree) / Connected networks</td><td>HTML DOM hierarchy, social/routing graphs</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="code-block" id="platforms-libraries">
+        <div class="code-block-header"><span class="code-block-lang">JavaScript</span><button class="code-block-copy">📋 Copy</button></div>
+        <pre><code><span class="comment">// Error Handling with try...catch (CBLM Module 5 §1.1.14)</span>
+<span class="keyword">try</span> {
+  <span class="keyword">let</span> result = undefinedVar + <span class="number">5</span>; <span class="comment">// Throws ReferenceError</span>
+} <span class="keyword">catch</span> (error) {
+  console.log(<span class="string">"An error occurred:"</span>, error.message);
+}</code></pre>
+      </div>
+      <div class="info-box">
+        <div class="info-box-title">🌐 JavaScript Platforms & Libraries Ecosystem (CBLM LO1 & LO3)</div>
+        <ul>
+          <li><strong>Platforms:</strong> <strong>Node.js</strong> (server-side event-driven runtime via <code>http.createServer</code>), <strong>React.js</strong> (component UI & Virtual DOM), <strong>Vue.js</strong> (progressive reactive UI), <strong>AngularJS</strong> (MVC two-way binding).</li>
+          <li><strong>Libraries:</strong> <strong>jQuery</strong> (DOM/AJAX), <strong>D3.js</strong> (SVG charts/data visualization), <strong>MooTools</strong> (modular DOM/Ajax), <strong>JS Charts</strong>, <strong>ImageFX</strong>, and <strong>Datejs / Day.js</strong>.</li>
+        </ul>
       </div>
 
       <h2 id="element2"><span class="icon">🔀</span> Element 2: Apply Control Structures</h2>
@@ -372,11 +429,12 @@ console.log(x); <span class="comment">// undefined (hoisted but not initialized)
       <h2 id="element4"><span class="icon">🖱️</span> Element 4: DOM Manipulation and Event Handling</h2>
 
       <div class="info-box">
-        <div class="info-box-title">📌 What is the DOM?</div>
-        <p>The <strong>Document Object Model (DOM)</strong> is a tree-like representation of your HTML document. JavaScript uses the DOM to read, modify, add, and remove HTML elements dynamically — making web pages interactive without reloading.</p>
+        <div class="info-box-title">📌 BOM vs. DOM (CBLM Module 5 LO2)</div>
+        <p><strong>DOM (Document Object Model — W3C Standardized):</strong> Tree-like representation of your HTML document (<code>document</code>) used to read, traverse (<code>parentElement</code>, <code>nextElementSibling</code>, <code>previousElementSibling</code>), and modify elements dynamically.</p>
+        <p><strong>BOM (Browser Object Model — Browser-provided):</strong> Interfaces for interacting with the browser itself outside the document: <code>window.location</code> (URL), <code>window.alert()</code>, <code>window.open()</code>, and <code>window.history</code> (<code>history.back()</code>, <code>history.forward()</code>).</p>
       </div>
 
-      <h2 id="dom-select"><span class="icon">🎯</span> DOM Selection Methods</h2>
+      <h2 id="dom-select"><span class="icon">🎯</span> DOM Selection & Traversal Methods</h2>
       <div class="code-block">
         <div class="code-block-header"><span class="code-block-lang">JavaScript</span><button class="code-block-copy">📋 Copy</button></div>
         <pre><code><span class="comment">// Select by ID (returns single element)</span>
@@ -392,7 +450,13 @@ console.log(x); <span class="comment">// undefined (hoisted but not initialized)
 <span class="keyword">const</span> buttons = document.getElementsByClassName(<span class="string">"btn"</span>);
 
 <span class="comment">// Select by tag name</span>
-<span class="keyword">const</span> paragraphs = document.getElementsByTagName(<span class="string">"p"</span>);</code></pre>
+<span class="keyword">const</span> paragraphs = document.getElementsByTagName(<span class="string">"p"</span>);
+
+<span class="comment">// DOM Navigation / Traversal (CBLM §2.2) &amp; BOM History</span>
+<span class="keyword">const</span> parent = firstCard.parentElement;
+<span class="keyword">const</span> nextSibling = firstCard.nextElementSibling;
+<span class="keyword">const</span> prevSibling = firstCard.previousElementSibling;
+<span class="comment">// window.location.href, history.back(), history.forward(), window.open()</span></code></pre>
       </div>
 
       <h2 id="dom-manipulate"><span class="icon">🔧</span> DOM Manipulation</h2>
@@ -482,6 +546,43 @@ button.removeEventListener(<span class="string">"click"</span>, handleClick);</c
         </table>
       </div>
 
+      <h2 id="debugging"><span class="icon">🐞</span> Debugging JavaScript in Browser DevTools (CBLM LO3 §3.2)</h2>
+      <div class="pc-card">
+        <h4>6 Core JavaScript Debugging Techniques</h4>
+        <ol>
+          <li><strong><code>console.log()</code> Inspection:</strong> Log variables and execution checkpoints during development (remove verbose logs before production).</li>
+          <li><strong>Breakpoints:</strong> Click line numbers in DevTools <strong>Sources / Debugger</strong> panel to pause script execution mid-run.</li>
+          <li><strong>Inspect Variables &amp; Scope:</strong> View live values of local variables, objects, and arrays while paused at a breakpoint.</li>
+          <li><strong>Step-by-Step Execution:</strong> Step Over, Step Into, and Step Out line-by-line to isolate logic bugs.</li>
+          <li><strong>Error Messages &amp; Stack Traces:</strong> Read exception names (<code>SyntaxError</code>, <code>ReferenceError</code>, <code>TypeError</code>), exact line numbers, and the call stack leading to the crash.</li>
+          <li><strong>DevTools Panels:</strong> Combine <strong>Console</strong> (logs/REPL), <strong>Sources/Debugger</strong> (breakpoints), and <strong>Network</strong> (API status &amp; script loading).</li>
+        </ol>
+      </div>
+
+      <h2 id="jquery-ref"><span class="icon">💲</span> jQuery Reference (CBLM Module 5 LO4 Context)</h2>
+      <div class="info-box">
+        <div class="info-box-title">ℹ️ Curriculum Note: Why jQuery Appears in CBLM V1 vs. Core JS in CS V2</div>
+        <p><strong>CBLM Module 5 LO4</strong> teaches jQuery, whereas <strong>CS-ICT-WD-L3-EN-V2</strong> replaced jQuery with modern native JavaScript (<code>querySelector</code>, <code>classList</code>, <code>fetch</code>). For NSDA trainees studying the V1 CBLM alongside CS V2, here are the essential jQuery patterns:</p>
+      </div>
+      <div class="code-block">
+        <div class="code-block-header"><span class="code-block-lang">JavaScript (jQuery)</span><button class="code-block-copy">📋 Copy</button></div>
+        <pre><code><span class="comment">// Include via CDN: &lt;script src="https://code.jquery.com/jquery-3.6.0.min.js"&gt;&lt;/script&gt;</span>
+$(<span class="keyword">document</span>).ready(<span class="keyword">function</span>() {
+  <span class="comment">// Selectors &amp; Events (.click, .hover, .on)</span>
+  $(<span class="string">"#myButton"</span>).click(<span class="keyword">function</span>() {
+    $(<span class="string">"#greeting"</span>).text(<span class="string">"Updated with jQuery!"</span>).addClass(<span class="string">"active"</span>);
+    $(<span class="string">".box"</span>).css(<span class="string">"border-color"</span>, <span class="string">"#38bdf8"</span>).fadeIn(<span class="number">300</span>);
+  });
+
+  <span class="comment">// Manipulation: append(), prepend(), html(), text(), attr(), removeClass()</span>
+  <span class="comment">// Effects: fadeIn(), fadeOut(), slideDown(), slideUp(), animate()</span>
+  <span class="comment">// AJAX: $.ajax(), $.get(), $.post(), $.getJSON(), $.load()</span>
+  $.get(<span class="string">"/api/status"</span>, <span class="keyword">function</span>(data) {
+    console.log(data);
+  });
+});</code></pre>
+      </div>
+
       <h2 id="examples"><span class="icon">💡</span> Practical Examples</h2>
 
       <h3>Example 1: Dark Mode Toggle</h3>
@@ -562,6 +663,55 @@ addBtn.addEventListener(<span class="string">"click"</span>, () => {
   list.appendChild(li);
   input.value = <span class="string">""</span>; <span class="comment">// Clear input</span>
 });</code></pre>
+      </div>
+
+      <h2 id="cblm-tasks"><span class="icon">📋</span> Practical Job Sheets & Spec Requirements (From CBLM Module 5)</h2>
+      <p>Hands-on practical assignments from <strong>CBLM Module 5 (<code>CBLM-ICT-WD-05-L3-EN-V1</code>)</strong>:</p>
+      <p class="text-muted"><strong>Standard Hardware &amp; Tools (Spec Sheets 1–4):</strong> Core i3 PC with 4 GB RAM, Modern Web Browser (Chrome/Firefox), High-speed Internet, Code Editor/IDE (VS Code / Sublime Text). <em>(Note: Printed Spec Sheets 1–4 in Module 5 accidentally left an "Image processing software" row as a template artifact, and p. 59's Review of Competency table pasted Design-to-HTML items.)</em></p>
+
+      <div class="accordion">
+        <div class="accordion-item open">
+          <div class="accordion-header"><span>Job Sheet 1: Assist JavaScript Development (JS Core, Platforms &amp; Libraries)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objective:</strong> Practice all 15 JavaScript core components, inspect JS platforms, and test JS libraries in Browser DevTools.</p>
+            <ol>
+              <li>Install VS Code and a modern browser with DevTools.</li>
+              <li>Write snippets for variables, functions, loops, <code>if/else</code>, <code>switch</code>, objects, arrays, <code>console.log()</code>, comments, data types, operators, comparisons, <code>break</code>, <code>try...catch</code> error handling, and form validation.</li>
+              <li>Research and test Node.js, React, Vue, Angular, and libraries (jQuery, MooTools, Datejs/Day.js, Chart libraries) and document findings.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Job Sheet 2: Assist JavaScript Web Developer (BOM &amp; DOM)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objective:</strong> Identify JS selectors and apply Browser Object Model (BOM) &amp; Document Object Model (DOM) dynamically.</p>
+            <ol>
+              <li>Select elements via <code>getElementById</code>, <code>getElementsByClassName</code>, <code>getElementsByTagName</code>, <code>querySelector</code>, and <code>querySelectorAll</code>.</li>
+              <li>Modify text/HTML/CSS dynamically and inspect <code>window.location</code>, <code>window.open()</code>, <code>history.back()</code>, and <code>history.forward()</code>.</li>
+              <li>Debug events and DOM updates in Console and store reusable snippets in a code repository.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Job Sheet 3: Write, Debug JavaScript &amp; Utilize Libraries</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objective:</strong> Follow professional external <code>script.js</code> authoring, DevTools debugging, and library integration workflows.</p>
+            <ol>
+              <li><strong>Write Code:</strong> Analyze requirements → write modular functions → test edge cases &amp; <code>try...catch</code> → refactor cleanly with comments.</li>
+              <li><strong>Debug Code:</strong> Open DevTools Sources/Console → set breakpoints → inspect variables → step line-by-line → analyze stack traces → fix &amp; retest.</li>
+              <li><strong>Integrate Libraries:</strong> Select compatible libraries via <code>&lt;script&gt;</code> or <code>npm</code>/<code>yarn</code>, read docs, test cross-browser compatibility.</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Job Sheet 4: Integrate jQuery (CBLM Module 5 Legacy Lab)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Objective:</strong> Link jQuery via CDN or local file, wrap initialization in <code>$(document).ready()</code>, and apply DOM selectors, events, fade animations, and AJAX requests on a sample interactive page.</p>
+          </div></div>
+        </div>
       </div>
 
       <h2 id="evidence"><span class="icon">📊</span> Evidence Guide</h2>
@@ -1191,6 +1341,81 @@ searchInput.addEventListener('input', debounce((e) => {
         <div class="qa-question"><span class="qa-qnum">Q12:</span> How do you identify and prevent memory leaks in single-page JavaScript applications?</div>
         <div class="qa-answer">
           <p><strong>Common Causes of Memory Leaks:</strong></p><ol><li><strong>Dangling Event Listeners:</strong> Attaching listeners to DOM elements without calling <code>removeEventListener</code> when those elements are removed from the page.</li><li><strong>Uncleared Timers:</strong> Running <code>setInterval</code> loops that reference variables long after the containing component has unmounted.</li><li><strong>Accidental Global Variables:</strong> Assigning to undeclared variables (e.g. <code>leakVar = 'data'</code> instead of <code>const leakVar</code>), pinning data to the global <code>window</code> object permanently.</li><li><strong>Detached DOM Tree References:</strong> Storing references to removed DOM nodes in an array or cache object, preventing garbage collection.</li></ol><p><strong>Prevention & Diagnostics:</strong> Always cleanup timers (<code>clearInterval</code>) and listeners upon unmount. Use Chrome DevTools <em>Memory</em> panel to take Heap Snapshots and inspect detached elements.</p>
+        </div>
+      </div>
+
+      <h2 id="self-checks"><span class="icon">✅</span> CBLM Self-Checks & Answer Keys (Module 5 Official Questionnaires)</h2>
+      <p>Complete questionnaires and verified answer keys from <strong>CBLM Module 5 (<code>CBLM-ICT-WD-05-L3-EN-V1</code>)</strong>:</p>
+
+      <div class="accordion">
+        <div class="accordion-item open">
+          <div class="accordion-header"><span>Self-Check 1: Identify JavaScript Core (10 Short Q&amp;As)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <ol>
+              <li><strong>Purpose of a variable in JS?</strong> Stores and manipulates data in JavaScript.</li>
+              <li><strong>How do you declare a function in JS?</strong> Using <code>function myFunc() { ... }</code> (or function expressions / arrow functions). <em>(Note: Printed Answer Key 1 left Q2 blank in the CBLM PDF.)</em></li>
+              <li><strong>Purpose of a loop in JS?</strong> Repeats a block of code multiple times.</li>
+              <li><strong>How to write a conditional statement?</strong> Conditions (<code>if</code>, <code>else if</code>, <code>else</code>) execute different actions based on specific criteria.</li>
+              <li><strong>Role of switches in JS?</strong> Selects one of many code blocks to execute based on a matching case.</li>
+              <li><strong>How to create an object in JS?</strong> Objects represent entities with properties/methods (e.g., <code>{ name: "Ali" }</code> or constructor with <code>new</code>).</li>
+              <li><strong>How to define an array in JS?</strong> Arrays store multiple ordered values in a single variable using <code>[...]</code>.</li>
+              <li><strong>How to output a message or result?</strong> Display info in the browser console (<code>console.log()</code>) or DOM webpage.</li>
+              <li><strong>Purpose of comments in JS?</strong> Adds human-readable notes/explanations ignored by the JS engine.</li>
+              <li><strong>Different data types available in JS?</strong> Numbers, strings, booleans, objects, arrays (plus <code>bigint</code>, <code>undefined</code>, <code>null</code>, <code>symbol</code> in CS V2).</li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Self-Check 2: Introduce BOM &amp; DOM (5 Short Q&amp;As + 5 MCQs)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Short Questions:</strong></p>
+            <ol>
+              <li><strong>Purpose of BOM?</strong> Provides access to browser objects and properties (window, history, location).</li>
+              <li><strong>Purpose of DOM?</strong> Structured representation of HTML/XML documents giving access to elements and properties.</li>
+              <li><strong>How to identify selectors in JS?</strong> Selectors target specific webpage elements (e.g., ID, class, tag, CSS query selectors).</li>
+              <li><strong>Apply BOM in JS?</strong> Handle browser events, manipulate the browser window, navigate history, and access URL/browser properties.</li>
+              <li><strong>Apply DOM in JS?</strong> Dynamically manipulate webpage elements, styles, attributes, and content.</li>
+            </ol>
+            <p><strong>MCQs (Official Key):</strong></p>
+            <ol>
+              <li>Structured representation of HTML/XML documents? — <strong>b) DOM</strong></li>
+              <li>What does BOM stand for? — <strong>a) Browser Object Model</strong></li>
+              <li>NOT a type of selector in JS? — <strong>d) Method selector</strong></li>
+              <li>Purpose of applying BOM? — <strong>b) To handle browser-specific events</strong></li>
+              <li>How can you apply DOM in JS? — <strong>b) Manipulating web page elements and their attributes</strong></li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Self-Check 3: Integrate JavaScript (5 Short Q&amp;As + 5 Fill-in-the-Gap)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Short Questions:</strong></p>
+            <ol>
+              <li><strong>Purpose of writing JS code?</strong> Create interactive and dynamic functionality in web applications.</li>
+              <li><strong>Why is debugging important?</strong> Identifies and fixes code errors so scripts execute as intended.</li>
+              <li><strong>How do JS libraries help?</strong> Provide pre-built functions, components, and utilities saving time and effort.</li>
+              <li><strong>Best practices when writing JS?</strong> Descriptive variable names, comments, modular functions, and consistent conventions.</li>
+              <li><strong>Common debugging techniques?</strong> <code>console.log()</code>, DevTools breakpoints, inspecting error messages, stepping through code.</li>
+            </ol>
+            <p><strong>Fill in the Gaps:</strong> (1) <code>&lt;script&gt;</code> tags • (2) <strong>debugging</strong> • (3) <strong>functions</strong> • (4) <strong>function</strong> • (5) <strong>push</strong></p>
+          </div></div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Self-Check 4: Integrate jQuery (5 Short Q&amp;As + 5 Fill-in-the-Gap)</span><span class="arrow">▼</span></div>
+          <div class="accordion-body"><div class="accordion-body-inner">
+            <p><strong>Short Questions:</strong></p>
+            <ol>
+              <li><strong>What is jQuery?</strong> A JS library simplifying HTML traversal, event handling, animation, and AJAX interactions.</li>
+              <li><strong>How to include jQuery?</strong> Add the jQuery <code>&lt;script&gt;</code> tag before your own JavaScript file.</li>
+              <li><strong>Purpose of <code>.click()</code>?</strong> Attaches a click event handler to selected elements.</li>
+              <li><strong>Purpose of <code>.fadeOut()</code>?</strong> Creates a fading animation gradually lowering opacity.</li>
+              <li><strong>Significance of <code>$(document).ready()</code>?</strong> Ensures jQuery executes only after the DOM has fully loaded.</li>
+            </ol>
+            <p><strong>Fill in the Gaps:</strong> (1) <strong>HTML</strong> • (2) <strong>text</strong> • (3) <strong>animations</strong> • (4) <strong>GET</strong> • (5) <strong>DOM</strong></p>
+          </div></div>
         </div>
       </div>
 
