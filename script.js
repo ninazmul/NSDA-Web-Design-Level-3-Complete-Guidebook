@@ -23,8 +23,9 @@
   const languageTools = document.createElement('div');
   languageTools.className = 'language-tools notranslate';
   languageTools.setAttribute('translate', 'no');
+  languageTools.setAttribute('role', 'group');
+  languageTools.setAttribute('aria-label', 'Language');
   languageTools.innerHTML = `
-    <span class="language-tools-label">AI Translate</span>
     <button type="button" class="language-btn active" data-language="en" aria-label="Show English" aria-pressed="true">EN</button>
     <button type="button" class="language-btn" data-language="bn" aria-label="Translate to Bengali" aria-pressed="false">বাংলা</button>
     <span class="language-status" role="status" aria-live="polite"></span>

@@ -21,9 +21,29 @@ const routeByFile: Record<string, string> = {
 };
 
 function extractMain(html: string) {
-  const match = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
-  if (!match) return "<section><h1>Content unavailable</h1></section>";
-  return match[1].replace(/href=(['"])([^'"]+\.html(?:#[^'"]*)?)\1/gi, (attribute, quote: string, href: string) => {
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
+  let content = main?.[1];
+
+  if (!content) {
+    const pageLayout = /<div\b(?=[^>]*\bclass=(['"])[^'"]*\bpage-layout\b[^'"]*\1)[^>]*>/i.exec(html);
+    if (pageLayout) {
+      const tags = /<\/?div\b[^>]*>/gi;
+      tags.lastIndex = pageLayout.index;
+      let depth = 0;
+      let tag: RegExpExecArray | null;
+
+      while ((tag = tags.exec(html))) {
+        depth += tag[0].startsWith("</") ? -1 : 1;
+        if (depth === 0) {
+          content = html.slice(pageLayout.index, tags.lastIndex);
+          break;
+        }
+      }
+    }
+  }
+
+  if (!content) return "<section><h1>Content unavailable</h1></section>";
+  return content.replace(/href=(['"])([^'"]+\.html(?:#[^'"]*)?)\1/gi, (attribute, quote: string, href: string) => {
     const [file, hash] = href.split("#");
     const route = routeByFile[file];
     return route ? `href=${quote}${route}${hash ? `#${hash}` : ""}${quote}` : attribute;
